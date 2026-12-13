@@ -1,0 +1,955 @@
+[
+  {
+    "id": "xby-yangmingshan-ew",
+    "name": "陽明山東西大縱走（十連峰）",
+    "area": "台北市士林・北投（陽明山）",
+    "level": 5,
+    "kind": "進階縱走",
+    "peaks": "小百岳 No.002 七星山 1120 m、No.001 大屯山 1092 m；另串頂山、石梯嶺、雞心崙、七星東峰、大屯南/西峰、面天山 977 m（非小百岳）、向天山",
+    "audience": "有長程縱走經驗的成人；不適合親子（可拆段：擎天崗–冷水坑、七星山單登、二子坪–面天山）",
+    "segments": [
+      {
+        "label": "風櫃嘴 → 頂山 → 石梯嶺 → 雞心崙 → 擎天崗／冷水坑",
+        "dist": "東段稜線，官方分段里程未查證"
+      },
+      {
+        "label": "冷水坑 → 七星東峰 → 七星主峰（No.002）→ 小油坑",
+        "dist": "小油坑→七星主峰 1.6 km（2026-10-27 至 2027-01-19 封閉施工，改冷水坑／苗圃登山口）"
+      },
+      {
+        "label": "小油坑／鞍部 → 大屯主峰（No.001）→ 大屯南峰 → 大屯西峰 → 面天山 → 向天山 → 清天宮",
+        "dist": "西段拉繩陡坡連續，官方分段里程未查證"
+      }
+    ],
+    "total": "約 22.5–24.9 km（山友估算，口徑不一；陽管處官方全長未查證）",
+    "climb": "總爬升約 1448–1734 m（估算，來源不一）",
+    "time": "約 9–13 小時（估算，含休息差異大）；務必清晨出發、備頭燈",
+    "trailheads": "登山口：風櫃嘴登山口（士林區溪山里）；下山口：清天宮（北投區復興三路）",
+    "transit": "東端市民小巴 1（捷運劍潭站，班次少、末班約 17:30）；西端小 6（捷運北投站↔清天宮，約 20–30 分一班）；撤退點擎天崗、冷水坑、小油坑、二子坪／鞍部（108 遊園公車）",
+    "supply": "擎天崗、冷水坑、小油坑、二子坪遊客服務站有廁所／販賣（細節未逐一查證）；稜線無水源，自備足量",
+    "caution": "大屯南/西峰拉繩陡坡、芒草、曝曬、午後雷陣雨、東北季風；擎天崗野化水牛保持距離；摸黑需頭燈。拓印活動已於 2024-06-30 截止（拓印點仍在）。小油坑段封閉至 2027-01-19，出發前查陽管處公告",
+    "startQuery": "風櫃嘴登山口 台北市士林區溪山里",
+    "endQuery": "清天宮 台北市北投區復興三路",
+    "parkingTrailIds": [
+      "fengguizui",
+      "qingtiangang",
+      "qixingshan",
+      "datunshan",
+      "miantianshan"
+    ],
+    "waypoints": [
+      {
+        "name": "風櫃嘴登山口（起點）",
+        "lat": 25.128,
+        "lon": 121.59365
+      },
+      {
+        "name": "擎天崗遊客服務站（撤退點）",
+        "lat": 25.16718,
+        "lon": 121.57401
+      },
+      {
+        "name": "清天宮（下山口）",
+        "lat": 25.16012,
+        "lon": 121.50066
+      }
+    ],
+    "sourceLabel": "運動部 i運動小百岳總表／陽明山東西大縱走查證整理",
+    "sourceUrl": "https://isports.sa.gov.tw/apps/TIS/TIS05/TIS0550M_03v1.aspx",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%A2%A8%E6%AB%83%E5%98%B4%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E6%BA%AA%E5%B1%B1%E9%87%8C",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B8%85%E5%A4%A9%E5%AE%AE%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E5%BE%A9%E8%88%88%E4%B8%89%E8%B7%AF",
+    "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E9%A2%A8%E6%AB%83%E5%98%B4%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E6%BA%AA%E5%B1%B1%E9%87%8C",
+    "parkingLots": [
+      {
+        "name": "風櫃嘴路邊小型停車空間",
+        "fee": "unknown",
+        "feeLabel": "收費未查證",
+        "note": "登山口路邊，收費未查證",
+        "query": "風櫃嘴登山口 停車 台北市士林區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%A2%A8%E6%AB%83%E5%98%B4%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E5%81%9C%E8%BB%8A%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E9%A2%A8%E6%AB%83%E5%98%B4%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E5%81%9C%E8%BB%8A%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+      },
+      {
+        "name": "擎天崗停車場（另一端）",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "擎天崗服務站旁，小客車 30 元／時（陽明山國家公園收費上限）",
+        "query": "擎天崗停車場 台北市士林區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%93%8E%E5%A4%A9%E5%B4%97%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E6%93%8E%E5%A4%A9%E5%B4%97%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+      },
+      {
+        "name": "擎天崗停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "服務站旁，小客車 30 元／時（陽明山國家公園收費上限）",
+        "query": "擎天崗停車場 台北市士林區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%93%8E%E5%A4%A9%E5%B4%97%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E6%93%8E%E5%A4%A9%E5%B4%97%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+      },
+      {
+        "name": "小油坑停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "小油坑服務站旁，小客車 30 元／時（陽明山國家公園收費上限）",
+        "query": "小油坑停車場 陽明山",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E6%B2%B9%E5%9D%91%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E9%99%BD%E6%98%8E%E5%B1%B1",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%B2%B9%E5%9D%91%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E9%99%BD%E6%98%8E%E5%B1%B1"
+      },
+      {
+        "name": "冷水坑停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "冷水坑服務站旁，小客車 30 元／時（陽明山國家公園收費上限）",
+        "query": "冷水坑停車場 陽明山",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%86%B7%E6%B0%B4%E5%9D%91%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E9%99%BD%E6%98%8E%E5%B1%B1",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%86%B7%E6%B0%B4%E5%9D%91%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E9%99%BD%E6%98%8E%E5%B1%B1"
+      },
+      {
+        "name": "大屯山鞍部停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "登山口對面，小客車 30 元／時（陽明山國家公園收費上限，半小時計）",
+        "query": "大屯山鞍部停車場 陽明山",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%B1%AF%E5%B1%B1%E9%9E%8D%E9%83%A8%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E9%99%BD%E6%98%8E%E5%B1%B1",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%A4%A7%E5%B1%AF%E5%B1%B1%E9%9E%8D%E9%83%A8%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E9%99%BD%E6%98%8E%E5%B1%B1"
+      },
+      {
+        "name": "二子坪停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "服務站旁，小客車 30 元／時（陽明山國家公園收費上限），假日易滿",
+        "query": "二子坪停車場 陽明山",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%BA%8C%E5%AD%90%E5%9D%AA%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E9%99%BD%E6%98%8E%E5%B1%B1",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E4%BA%8C%E5%AD%90%E5%9D%AA%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E9%99%BD%E6%98%8E%E5%B1%B1"
+      }
+    ]
+  },
+  {
+    "id": "xby-taipei-grand",
+    "name": "台北大縱走精華串（第三段七星＋第六段南港山）",
+    "area": "台北市（陽明山→南港・信義）",
+    "level": 4,
+    "kind": "進階縱走",
+    "peaks": "小百岳 No.002 七星山 1120 m（第三段）、No.013 南港山 375 m（第六段）；親子替代第五段 No.009 劍潭山 153 m。注意第六段不經象山（象山為支線、非小百岳）",
+    "audience": "進階成人分兩天各走一段；親子改走第五段劍潭山–碧山巖（官方評易）或第六段短版",
+    "segments": [
+      {
+        "label": "第三段：小油坑 → 七星主/東峰（No.002）→ 冷水坑 → 擎天崗 → 風櫃口",
+        "dist": "官方約 13 km／7–8 小時／難（大地處口徑）；山友估算 11.9 km、爬升 528 m、約 4 小時 14 分"
+      },
+      {
+        "label": "第六段：中華科技大學 → 九五峰 → 南港山三角點（No.013）→ 拇指山支線 → 麟光站",
+        "dist": "官方約 11 km／5–6 小時／中；山友估算 10.2 km、爬升 490 m、約 3 小時 24 分"
+      },
+      {
+        "label": "親子替代第五段：捷運劍潭站 → 劍潭山老地方（No.009）→ 碧山巖",
+        "dist": "官方約 12 km／6–7 小時／易；山友估算 9.5 km、爬升 488 m、約 2 小時 46 分"
+      }
+    ],
+    "total": "第三段約 11.9–13 km、第六段約 10.2–11 km（分開兩天走，非同一天連走）",
+    "climb": "第三段約 528 m、第六段約 490 m（山友估算；官方總爬升未查證）",
+    "time": "官方口徑每段 5–8 小時（寬裕）；健腳估算每段約 3–4.5 小時",
+    "trailheads": "第三段登山口小油坑、下山口風櫃口；第六段登山口中華科技大學（南港）、下山口捷運麟光站；第五段劍潭站→碧山巖",
+    "transit": "捷運劍潭、麟光、大湖公園站；小油坑／冷水坑 108 遊園公車、風櫃嘴市民小巴 1、碧山巖小 2 至捷運內湖站、中華科大公車至捷運南港／昆陽（班次未查證）；沿途多處可下撤市區",
+    "supply": "遊客服務站、捷運站、市區段可補給；山徑段自備水，廁所逐點未查證",
+    "caution": "七星山小油坑段封閉至 2027-01-19（改冷水坑／苗圃）；階梯多、夏季曝曬與午後雷雨；第二段大屯西/南峰拉繩泥濘（若連走）",
+    "startQuery": "小油坑遊客服務站 七星山登山口 陽明山",
+    "endQuery": "捷運麟光站 台北市大安區",
+    "parkingTrailIds": [
+      "qixingshan",
+      "fengguizui",
+      "jiantanshan"
+    ],
+    "waypoints": [
+      {
+        "name": "擎天崗遊客服務站（第三段撤退點）",
+        "lat": 25.16718,
+        "lon": 121.57401
+      },
+      {
+        "name": "風櫃嘴（第三段下山口）",
+        "lat": 25.128,
+        "lon": 121.59365
+      },
+      {
+        "name": "中華科技大學（第六段登山口）",
+        "lat": 25.03359,
+        "lon": 121.60992
+      },
+      {
+        "name": "捷運麟光站（第六段下山口）",
+        "lat": 25.01811,
+        "lon": 121.55898
+      },
+      {
+        "name": "劍潭山老地方觀機平台（第五段親子替代）",
+        "lat": 25.09045,
+        "lon": 121.53679
+      }
+    ],
+    "sourceLabel": "臺北市大地工程處台北大縱走（整理查證）",
+    "sourceUrl": "https://zh-tw.hikingbook.net/posts/%E8%87%BA%E5%8C%97%E5%A4%A7%E7%B8%B1%E8%B5%B0%E5%85%A8%E6%94%BB%E7%95%A5",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E6%B2%B9%E5%9D%91%E9%81%8A%E5%AE%A2%E6%9C%8D%E5%8B%99%E7%AB%99%20%E4%B8%83%E6%98%9F%E5%B1%B1%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E9%99%BD%E6%98%8E%E5%B1%B1",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%8D%B7%E9%81%8B%E9%BA%9F%E5%85%89%E7%AB%99%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80",
+    "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%B2%B9%E5%9D%91%E9%81%8A%E5%AE%A2%E6%9C%8D%E5%8B%99%E7%AB%99%20%E4%B8%83%E6%98%9F%E5%B1%B1%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E9%99%BD%E6%98%8E%E5%B1%B1",
+    "parkingLots": [
+      {
+        "name": "小油坑停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "小油坑服務站旁，小客車 30 元／時（陽明山國家公園收費上限）",
+        "query": "小油坑停車場 陽明山",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E6%B2%B9%E5%9D%91%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E9%99%BD%E6%98%8E%E5%B1%B1",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E6%B2%B9%E5%9D%91%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E9%99%BD%E6%98%8E%E5%B1%B1"
+      },
+      {
+        "name": "冷水坑停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "冷水坑服務站旁，小客車 30 元／時（陽明山國家公園收費上限）",
+        "query": "冷水坑停車場 陽明山",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%86%B7%E6%B0%B4%E5%9D%91%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E9%99%BD%E6%98%8E%E5%B1%B1",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%86%B7%E6%B0%B4%E5%9D%91%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E9%99%BD%E6%98%8E%E5%B1%B1"
+      },
+      {
+        "name": "風櫃嘴路邊小型停車空間",
+        "fee": "unknown",
+        "feeLabel": "收費未查證",
+        "note": "登山口路邊，收費未查證",
+        "query": "風櫃嘴登山口 停車 台北市士林區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%A2%A8%E6%AB%83%E5%98%B4%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E5%81%9C%E8%BB%8A%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E9%A2%A8%E6%AB%83%E5%98%B4%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E5%81%9C%E8%BB%8A%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+      },
+      {
+        "name": "擎天崗停車場（另一端）",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "擎天崗服務站旁，小客車 30 元／時（陽明山國家公園收費上限）",
+        "query": "擎天崗停車場 台北市士林區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%93%8E%E5%A4%A9%E5%B4%97%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E6%93%8E%E5%A4%A9%E5%B4%97%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+      },
+      {
+        "name": "劍潭海外青年活動中心停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "中山北路四段 16 號，距登山口約 250 m，付費（小型車約 30–40 元／時，有當日上限）",
+        "query": "劍潭海外青年活動中心停車場 中山北路四段16號 台北市士林區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8A%8D%E6%BD%AD%E6%B5%B7%E5%A4%96%E9%9D%92%E5%B9%B4%E6%B4%BB%E5%8B%95%E4%B8%AD%E5%BF%83%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E5%9B%9B%E6%AE%B516%E8%99%9F%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%8A%8D%E6%BD%AD%E6%B5%B7%E5%A4%96%E9%9D%92%E5%B9%B4%E6%B4%BB%E5%8B%95%E4%B8%AD%E5%BF%83%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E4%B8%AD%E5%B1%B1%E5%8C%97%E8%B7%AF%E5%9B%9B%E6%AE%B516%E8%99%9F%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+      },
+      {
+        "name": "劍潭抽水站堤外停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "256 格，20 元／時（08–17 時）",
+        "query": "劍潭抽水站堤外停車場 台北市士林區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8A%8D%E6%BD%AD%E6%8A%BD%E6%B0%B4%E7%AB%99%E5%A0%A4%E5%A4%96%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%8A%8D%E6%BD%AD%E6%8A%BD%E6%B0%B4%E7%AB%99%E5%A0%A4%E5%A4%96%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+      }
+    ]
+  },
+  {
+    "id": "xby-wusi",
+    "name": "五四縱走（基隆聖稜線：五分山→四分尾山→大尖山）",
+    "area": "新北市瑞芳・平溪・汐止／基隆七堵界",
+    "level": 5,
+    "kind": "進階縱走",
+    "peaks": "小百岳 No.010 五分山 757 m、No.011 姜子寮山 729 m、No.012 汐止大尖山 460 m；另串頂子寮山、望古山、中窯尖、石硿大崙、耳空龜山、四分尾山 641 m（非小百岳）",
+    "audience": "有縱走經驗成人；不適合親子",
+    "segments": [
+      {
+        "label": "五分山（No.010）→ 頂子寮山 → 望古山 → 中窯尖 → 姜子寮山（No.011）",
+        "dist": "前半拉繩陡坡、箭竹芒草，官方分段里程未查證"
+      },
+      {
+        "label": "姜子寮山 → 石硿大崙 → 磐石嶺福興宮（主要休息／撤退點）",
+        "dist": "福興宮可下平溪／汐止產業道路撤退（公車未查證）"
+      },
+      {
+        "label": "磐石嶺 → 耳空龜山 → 四分尾山 → 汐止大尖山（No.012）→ 天秀宮",
+        "dist": "後半稜線，終點天秀宮步行約 2 km 至汐止車站"
+      }
+    ],
+    "total": "約 20.1–21 km（山友估算；含車站接駁段約 26.5 km 口徑）",
+    "climb": "總爬升官方未查證，估約 1400–1700 m（依起訖點而異）",
+    "time": "10 小時以上（估算，實走約 10.5 小時）；務必清晨出發、備頭燈",
+    "trailheads": "登山口：五分山氣象站（平溪／瑞芳界）；下山口：天秀宮（汐止區勤進路 601 號）",
+    "transit": "起點搭基隆客運 846 至李家祖厝步行上氣象站，或計程車／接駁車；終點天秀宮→台鐵汐止站步行約 2 km；中途磐石嶺福興宮撤退",
+    "supply": "磐石嶺福興宮、天秀宮附近可休息；稜線無水源、補給點少，全部自備",
+    "caution": "前半拉繩陡坡濕滑、箭竹芒草、路條辨認、午後雷雨、摸黑頭燈必備；A 進 B 出建議大眾運輸＋接駁車，不要單車自駕",
+    "startQuery": "五分山氣象站 新北市平溪區",
+    "endQuery": "天秀宮 新北市汐止區勤進路601號",
+    "parkingTrailIds": [
+      "jiangziliao",
+      "dajianshan"
+    ],
+    "waypoints": [
+      {
+        "name": "五分山氣象站（起點）",
+        "lat": 25.07141,
+        "lon": 121.78143
+      },
+      {
+        "name": "姜子寮山（No.011）",
+        "lat": 25.06284,
+        "lon": 121.7223,
+        "ele": 729
+      },
+      {
+        "name": "天秀宮（下山口）",
+        "lat": 25.05274,
+        "lon": 121.66307
+      }
+    ],
+    "sourceLabel": "運動部 i運動小百岳總表／五四縱走查證整理",
+    "sourceUrl": "https://isports.sa.gov.tw/apps/TIS/TIS05/TIS0550M_03v1.aspx",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%BA%94%E5%88%86%E5%B1%B1%E6%B0%A3%E8%B1%A1%E7%AB%99%20%E6%96%B0%E5%8C%97%E5%B8%82%E5%B9%B3%E6%BA%AA%E5%8D%80",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E7%A7%80%E5%AE%AE%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B1%90%E6%AD%A2%E5%8D%80%E5%8B%A4%E9%80%B2%E8%B7%AF601%E8%99%9F",
+    "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E4%BA%94%E5%88%86%E5%B1%B1%E6%B0%A3%E8%B1%A1%E7%AB%99%20%E6%96%B0%E5%8C%97%E5%B8%82%E5%B9%B3%E6%BA%AA%E5%8D%80",
+    "parkingLots": [
+      {
+        "name": "姜子寮山登山口停車場",
+        "fee": "free",
+        "feeLabel": "免費",
+        "note": "泰安產業道路底，免費，約 20 個車位",
+        "query": "姜子寮山登山口停車場 泰安產業道路 基隆市七堵區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A7%9C%E5%AD%90%E5%AF%AE%E5%B1%B1%E7%99%BB%E5%B1%B1%E5%8F%A3%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%B3%B0%E5%AE%89%E7%94%A2%E6%A5%AD%E9%81%93%E8%B7%AF%20%E5%9F%BA%E9%9A%86%E5%B8%82%E4%B8%83%E5%A0%B5%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%A7%9C%E5%AD%90%E5%AF%AE%E5%B1%B1%E7%99%BB%E5%B1%B1%E5%8F%A3%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%B3%B0%E5%AE%89%E7%94%A2%E6%A5%AD%E9%81%93%E8%B7%AF%20%E5%9F%BA%E9%9A%86%E5%B8%82%E4%B8%83%E5%A0%B5%E5%8D%80"
+      },
+      {
+        "name": "天秀宮停車場",
+        "fee": "free",
+        "feeLabel": "免費",
+        "note": "勤進路 601 號天秀宮旁，免費",
+        "query": "天秀宮停車場 勤進路601號 新北市汐止區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E7%A7%80%E5%AE%AE%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8B%A4%E9%80%B2%E8%B7%AF601%E8%99%9F%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B1%90%E6%AD%A2%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%A4%A9%E7%A7%80%E5%AE%AE%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8B%A4%E9%80%B2%E8%B7%AF601%E8%99%9F%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B1%90%E6%AD%A2%E5%8D%80"
+      }
+    ]
+  },
+  {
+    "id": "xby-huangdidian",
+    "name": "皇帝殿岩稜縱走（東峰→天王峰→西峰 O 型）",
+    "area": "新北市石碇區",
+    "level": 4,
+    "kind": "進階縱走",
+    "peaks": "無小百岳（皇帝殿東峰 593 m／西峰 579 m 為北部三大岩場名山，非小百岳，誠實標示）；串接價值在瘦稜岩場體驗",
+    "audience": "不懼高的大童以上與成人；幼兒與懼高者不適合",
+    "segments": [
+      {
+        "label": "小粗坑登山口（皇帝殿登山飲料站）→ 東峰 593 m",
+        "dist": "O 型全程 4.5 km（健行筆記）"
+      },
+      {
+        "label": "東峰 → 天王峰 562 m → 西峰 579 m（西峰高度來源不一）",
+        "dist": "瘦稜拉繩、鐵梯鐵鍊段"
+      },
+      {
+        "label": "西峰 → 天王廟／西峰登山口 → 回小粗坑停車場",
+        "dist": "環狀回原點，爬升約 379–450 m（估算）"
+      }
+    ],
+    "total": "約 4.5–4.7 km 環狀（估算）",
+    "climb": "約 379–450 m（估算）",
+    "time": "約 2 小時 49 分–5 小時（含休息拍照差異大）",
+    "trailheads": "登山口：小粗坑登山口（皇帝殿登山飲料站下方）；下山口：西峰登山口／天王廟，O 型回停車場",
+    "transit": "石碇老街公車（666 等，班次未查證）再步行／計程車至登山口；稜線中途下撤點少",
+    "supply": "東峰登山口旁有公廁；山上無水源，自備水",
+    "caution": "瘦稜拉繩鐵梯、青苔濕滑、懼高不宜；虎頭蜂季 8–11 月有回報；稜線曝曬，雨後避免",
+    "startQuery": "皇帝殿登山飲料站 小粗坑登山口 新北市石碇區",
+    "endQuery": "皇帝殿西峰登山口 新北市石碇區",
+    "parkingTrailIds": [
+      "huangdidian"
+    ],
+    "waypoints": [
+      {
+        "name": "小粗坑登山口（皇帝殿登山步道）",
+        "lat": 24.98939,
+        "lon": 121.67923
+      },
+      {
+        "name": "皇帝殿（東峰一帶）",
+        "lat": 24.99392,
+        "lon": 121.67567,
+        "ele": 593
+      }
+    ],
+    "sourceLabel": "健行筆記皇帝殿步道",
+    "sourceUrl": "https://hiking.biji.co/index.php?act=detail&id=131&q=trail",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9A%87%E5%B8%9D%E6%AE%BF%E7%99%BB%E5%B1%B1%E9%A3%B2%E6%96%99%E7%AB%99%20%E5%B0%8F%E7%B2%97%E5%9D%91%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E6%96%B0%E5%8C%97%E5%B8%82%E7%9F%B3%E7%A2%87%E5%8D%80",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9A%87%E5%B8%9D%E6%AE%BF%E8%A5%BF%E5%B3%B0%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E6%96%B0%E5%8C%97%E5%B8%82%E7%9F%B3%E7%A2%87%E5%8D%80",
+    "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E7%9A%87%E5%B8%9D%E6%AE%BF%E7%99%BB%E5%B1%B1%E9%A3%B2%E6%96%99%E7%AB%99%20%E5%B0%8F%E7%B2%97%E5%9D%91%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E6%96%B0%E5%8C%97%E5%B8%82%E7%9F%B3%E7%A2%87%E5%8D%80",
+    "parkingLots": [
+      {
+        "name": "小粗坑登山口停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "皇帝殿登山飲料站下方，假日收費（費率以現場公告為準）",
+        "query": "皇帝殿小粗坑登山口停車場 新北市石碇區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9A%87%E5%B8%9D%E6%AE%BF%E5%B0%8F%E7%B2%97%E5%9D%91%E7%99%BB%E5%B1%B1%E5%8F%A3%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E7%9F%B3%E7%A2%87%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E7%9A%87%E5%B8%9D%E6%AE%BF%E5%B0%8F%E7%B2%97%E5%9D%91%E7%99%BB%E5%B1%B1%E5%8F%A3%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E7%9F%B3%E7%A2%87%E5%8D%80"
+      }
+    ]
+  },
+  {
+    "id": "xby-guanyinshan",
+    "name": "觀音山硬漢嶺串（經典線＋占山北橫進階延伸）",
+    "area": "新北市五股區",
+    "level": 2,
+    "kind": "親子短串",
+    "peaks": "小百岳 No.005 觀音山（硬漢嶺）616 m；進階延伸串占山／尖山 381 m、潮音尖、盤絲尖、凌雲尖（皆非小百岳）",
+    "audience": "經典線適合 5 歲＋親子（石階連續陡上，幼兒需牽好）；占山北橫延伸適合進階成人",
+    "segments": [
+      {
+        "label": "經典親子線：凌雲禪寺 → 硬漢嶺（No.005）原路來回",
+        "dist": "單程約 1.56–1.6 km、爬升約 300 m、上山 40–60 分、來回 1.5–2 小時（估算）"
+      },
+      {
+        "label": "進階延伸：觀音山公車站 → 占山／尖山 → 潮音尖 → 盤絲尖 → 凌雲尖 → 硬漢嶺",
+        "dist": "占山段拉繩原始徑"
+      },
+      {
+        "label": "進階收尾：硬漢嶺 → 北橫古道（觀海亭）→ 觀音山遊客中心 → 林梢步道 → 凌雲禪寺",
+        "dist": "進階全串約 9 km、爬升約 680 m、約 5 小時（估算）"
+      }
+    ],
+    "total": "經典線來回約 3.2 km；進階全串約 9 km",
+    "climb": "經典線約 300 m；進階全串約 680 m（估算）",
+    "time": "經典線 1.5–2 小時；進階全串約 5 小時",
+    "trailheads": "登山口：凌雲禪寺（五股區凌雲路）；下山口同登山口（經典線）或觀音山遊客中心（進階）",
+    "transit": "公車 785（北門↔凌雲禪寺）、橘 20（捷運蘆洲站↔凌雲禪寺／遊客中心）；多登山口可下撤",
+    "supply": "凌雲禪寺、觀音山遊客中心有廁所／販賣（細節未查證）；稜線自備水",
+    "caution": "石階連續陡上；占山段拉繩、北橫古道濕滑且標示不明需離線地圖；山頂曝曬。停車收費說法衝突（官方表免費 vs 部落格 50 元／次），以現場公告為準",
+    "startQuery": "凌雲禪寺 新北市五股區",
+    "endQuery": "觀音山遊客中心 新北市五股區凌雲路三段130號",
+    "parkingTrailIds": [
+      "yinghanling"
+    ],
+    "waypoints": [
+      {
+        "name": "觀音山遊客中心",
+        "lat": 25.12937,
+        "lon": 121.41785
+      },
+      {
+        "name": "觀音山硬漢嶺（No.005）",
+        "lat": 25.12767,
+        "lon": 121.41948,
+        "ele": 616
+      }
+    ],
+    "sourceLabel": "北海岸及觀音山國家風景區管理處／硬漢嶺查證整理",
+    "sourceUrl": "https://www.northguan-nsa.gov.tw/Att_FCK/file/%E4%BA%A4%E9%80%9A%E9%83%A8%E8%A7%80%E5%85%89%E7%BD%B2%E5%8C%97%E8%A7%80%E8%99%95%E5%90%84%E9%81%8A%E6%86%A9%E6%99%AF%E9%BB%9E%E6%94%B6%E8%B2%BB%E3%80%81%E5%81%9C%E8%BB%8A%E8%B3%87%E8%A8%8A.pdf",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%87%8C%E9%9B%B2%E7%A6%AA%E5%AF%BA%20%E6%96%B0%E5%8C%97%E5%B8%82%E4%BA%94%E8%82%A1%E5%8D%80",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%A7%80%E9%9F%B3%E5%B1%B1%E9%81%8A%E5%AE%A2%E4%B8%AD%E5%BF%83%20%E6%96%B0%E5%8C%97%E5%B8%82%E4%BA%94%E8%82%A1%E5%8D%80%E5%87%8C%E9%9B%B2%E8%B7%AF%E4%B8%89%E6%AE%B5130%E8%99%9F",
+    "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%87%8C%E9%9B%B2%E7%A6%AA%E5%AF%BA%20%E6%96%B0%E5%8C%97%E5%B8%82%E4%BA%94%E8%82%A1%E5%8D%80",
+    "parkingLots": [
+      {
+        "name": "凌雲禪寺香客停車場",
+        "fee": "unknown",
+        "feeLabel": "收費未查證",
+        "note": "登山口附近，收費未查證",
+        "query": "凌雲禪寺停車場 新北市五股區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%87%8C%E9%9B%B2%E7%A6%AA%E5%AF%BA%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E4%BA%94%E8%82%A1%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%87%8C%E9%9B%B2%E7%A6%AA%E5%AF%BA%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E4%BA%94%E8%82%A1%E5%8D%80"
+      },
+      {
+        "name": "觀音山遊客中心停車場",
+        "fee": "free",
+        "feeLabel": "免費",
+        "note": "免費（北海岸及觀音山國家風景區管理處公告）",
+        "query": "觀音山遊客中心停車場 新北市五股區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%A7%80%E9%9F%B3%E5%B1%B1%E9%81%8A%E5%AE%A2%E4%B8%AD%E5%BF%83%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E4%BA%94%E8%82%A1%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E8%A7%80%E9%9F%B3%E5%B1%B1%E9%81%8A%E5%AE%A2%E4%B8%AD%E5%BF%83%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E4%BA%94%E8%82%A1%E5%8D%80"
+      }
+    ]
+  },
+  {
+    "id": "xby-jilong-teapot",
+    "name": "基隆山串茶壺山半屏山（黃金三稜）",
+    "area": "新北市瑞芳區九份・金瓜石",
+    "level": 4,
+    "kind": "進階縱走",
+    "peaks": "小百岳 No.006 基隆山 588 m（在瑞芳九份，非基隆市）；另串無耳茶壺山約 580–600 m、半屏山 713 m（皆非小百岳）",
+    "audience": "進階成人與大童；親子建議只走基隆山或茶壺山單座",
+    "segments": [
+      {
+        "label": "九份隔頂 → 基隆山（No.006）原路下山",
+        "dist": "基隆山步道單程官方 0.89 km（新北觀光網）；健行筆記 1.2 km、往返約 1 小時 10 分（口徑衝突並列）"
+      },
+      {
+        "label": "下山轉移：九份 → 金瓜石勸濟堂（公車 788／1062／965 或步行，兩山間無稜線直連）",
+        "dist": "轉移段，非山徑"
+      },
+      {
+        "label": "勸濟堂 → 朝寶亭 → 無耳茶壺山 → 半屏山 → 草山戰備道 → 黃金神社 → 黃金博物館／勸濟堂",
+        "dist": "茶壺往返 3.2 km／爬升 267 m／2–2.5 小時；茶壺–半屏–燦光寮 5.9 km／爬升 565 m／約 4.5 小時（估算）"
+      }
+    ],
+    "total": "全串合計約 8–9 km（估算加總，非單一來源）",
+    "climb": "茶壺–半屏段約 565 m；全串總爬升未查證",
+    "time": "約 6–7 小時（估算，含轉移與休息）",
+    "trailheads": "登山口：九份隔頂（基隆山）、金瓜石勸濟堂（茶壺山）；下山口：黃金博物館／勸濟堂",
+    "transit": "公車 1062（忠孝復興↔勸濟堂）、788（基隆／瑞芳↔金瓜石）、965（板橋↔金瓜石）；半屏山可下草山戰備道撤退",
+    "supply": "九份老街、勸濟堂、黃金博物館可補給／如廁；稜線無水源",
+    "caution": "茶壺巨岩拉繩、半屏山 V 型下切約 200 m、芒草季 11–12 月、曝曬強風；雨後濕滑不建議。茶壺步道曾封閉整修，出發前查公告",
+    "startQuery": "基隆山登山口 隔頂停車場 九份 新北市瑞芳區",
+    "endQuery": "勸濟堂 新北市瑞芳區金瓜石",
+    "parkingTrailIds": [
+      "jilongshan"
+    ],
+    "waypoints": [
+      {
+        "name": "無耳茶壺山",
+        "lat": 25.1134,
+        "lon": 121.81618
+      },
+      {
+        "name": "金瓜石勸濟堂（茶壺山登山口／下山口）",
+        "lat": 25.1097,
+        "lon": 121.8585
+      }
+    ],
+    "sourceLabel": "新北市觀光旅遊網基隆山步道",
+    "sourceUrl": "https://newtaipei.travel/zh-tw/attractions/detail/112882",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%B1%B1%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E9%9A%94%E9%A0%82%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E4%B9%9D%E4%BB%BD%20%E6%96%B0%E5%8C%97%E5%B8%82%E7%91%9E%E8%8A%B3%E5%8D%80",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8B%B8%E6%BF%9F%E5%A0%82%20%E6%96%B0%E5%8C%97%E5%B8%82%E7%91%9E%E8%8A%B3%E5%8D%80%E9%87%91%E7%93%9C%E7%9F%B3",
+    "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%9F%BA%E9%9A%86%E5%B1%B1%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E9%9A%94%E9%A0%82%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E4%B9%9D%E4%BB%BD%20%E6%96%B0%E5%8C%97%E5%B8%82%E7%91%9E%E8%8A%B3%E5%8D%80",
+    "parkingLots": [
+      {
+        "name": "隔頂停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "基隆山登山口旁，平日 150 元／次、假日 50 元／時",
+        "query": "隔頂停車場 九份 新北市瑞芳區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%9A%94%E9%A0%82%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E4%B9%9D%E4%BB%BD%20%E6%96%B0%E5%8C%97%E5%B8%82%E7%91%9E%E8%8A%B3%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E9%9A%94%E9%A0%82%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E4%B9%9D%E4%BB%BD%20%E6%96%B0%E5%8C%97%E5%B8%82%E7%91%9E%E8%8A%B3%E5%8D%80"
+      }
+    ]
+  },
+  {
+    "id": "xby-shimen-xizhou",
+    "name": "石門山串溪洲山（跨石門水庫壩頂連走）",
+    "area": "桃園市龍潭・大溪（石門水庫）",
+    "level": 3,
+    "kind": "進階縱走",
+    "peaks": "小百岳 No.023 溪洲山 577 m、No.024 石門山 551 m（龍潭）；另串新溪洲山 475 m、太平山 535 m（非小百岳）",
+    "audience": "大童親子可拆半走（只走石門山或新溪洲山 O 型）；全串適合進階成人",
+    "segments": [
+      {
+        "label": "溪洲山（No.023）→ 愚公亭 → 新溪洲山 → 雲霄飯店遺址",
+        "dist": "新溪洲山 O 型 4.91 km／爬升 324 m／約 4 小時（估算）"
+      },
+      {
+        "label": "石門水庫壩頂 → 高線收費站（跨壩連走，非純稜線）",
+        "dist": "壩區車輛管制時間內通行"
+      },
+      {
+        "label": "太平山 → 石門山（No.024）→ 石門山登山口（民治路）",
+        "dist": "石門山–新溪洲山實走 9.5 km／爬升 614 m／5 小時 21 分（山友紀錄）"
+      }
+    ],
+    "total": "石門山–新溪洲山約 9.5 km；含溪洲山主峰全串估 10–12 km（未查證單一值）",
+    "climb": "約 614 m（石門–新溪洲實走估算）",
+    "time": "約 5–6 小時（估算）",
+    "trailheads": "登山口：溪洲山登山口（坪林收費站旁）或石門山登山口（龍潭民治路）；下山口為另一端登山口",
+    "transit": "台灣好行慈湖線至石門水庫坪林收費站；壩頂／收費站可撤退搭公車（班次未查證）",
+    "supply": "水庫園區、石門山登山口商圈攤販可補給；山徑自備水，廁所逐點未查證",
+    "caution": "石階陡、夏季曝曬；注意壩區管制與售票時間（08:00–17:00）",
+    "startQuery": "溪洲山登山口 坪林收費站 桃園市大溪區康莊路五段721號",
+    "endQuery": "石門山登山口 民治路 桃園市龍潭區",
+    "parkingTrailIds": [
+      "xizhoushan",
+      "shimenshan"
+    ],
+    "waypoints": [
+      {
+        "name": "石門水庫坪林收費站（溪洲山端）",
+        "lat": 24.82059,
+        "lon": 121.25632
+      },
+      {
+        "name": "石門山登山口（龍潭）",
+        "lat": 24.8207,
+        "lon": 121.23766
+      }
+    ],
+    "sourceLabel": "水利署石門水庫／石門山新溪洲山查證整理",
+    "sourceUrl": "https://web.wra.gov.tw/shihmen/cp.aspx?n=7637",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%BA%AA%E6%B4%B2%E5%B1%B1%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E5%9D%AA%E6%9E%97%E6%94%B6%E8%B2%BB%E7%AB%99%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80%E5%BA%B7%E8%8E%8A%E8%B7%AF%E4%BA%94%E6%AE%B5721%E8%99%9F",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E9%96%80%E5%B1%B1%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E6%B0%91%E6%B2%BB%E8%B7%AF%20%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%8D%E6%BD%AD%E5%8D%80",
+    "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E6%BA%AA%E6%B4%B2%E5%B1%B1%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E5%9D%AA%E6%9E%97%E6%94%B6%E8%B2%BB%E7%AB%99%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80%E5%BA%B7%E8%8E%8A%E8%B7%AF%E4%BA%94%E6%AE%B5721%E8%99%9F",
+    "parkingLots": [
+      {
+        "name": "溪洲公園停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "石門水庫園區內，車輛入園費小客車 120 元（08–17 時售票）；管制站外另有免費停車場",
+        "query": "溪洲公園停車場 桃園市大溪區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%BA%AA%E6%B4%B2%E5%85%AC%E5%9C%92%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E6%BA%AA%E6%B4%B2%E5%85%AC%E5%9C%92%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80"
+      },
+      {
+        "name": "勞工育樂中心停車場",
+        "fee": "unknown",
+        "feeLabel": "收費未查證",
+        "note": "石門山登山口附近，收費未查證",
+        "query": "桃園市勞工育樂中心停車場 龍潭區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E5%8B%9E%E5%B7%A5%E8%82%B2%E6%A8%82%E4%B8%AD%E5%BF%83%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E9%BE%8D%E6%BD%AD%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E6%A1%83%E5%9C%92%E5%B8%82%E5%8B%9E%E5%B7%A5%E8%82%B2%E6%A8%82%E4%B8%AD%E5%BF%83%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E9%BE%8D%E6%BD%AD%E5%8D%80"
+      },
+      {
+        "name": "民治路路邊停車格",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "北端登山口路邊，部分路段每日 08–18 時 20 元／時（半小時計）",
+        "query": "石門山登山口 民治路 停車 桃園市龍潭區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E9%96%80%E5%B1%B1%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E6%B0%91%E6%B2%BB%E8%B7%AF%20%E5%81%9C%E8%BB%8A%20%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%8D%E6%BD%AD%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E7%9F%B3%E9%96%80%E5%B1%B1%E7%99%BB%E5%B1%B1%E5%8F%A3%20%E6%B0%91%E6%B2%BB%E8%B7%AF%20%E5%81%9C%E8%BB%8A%20%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%8D%E6%BD%AD%E5%8D%80"
+      }
+    ]
+  },
+  {
+    "id": "xby-shishan",
+    "name": "獅山古道串獅頭山（獅頭→獅尾）",
+    "area": "新竹縣峨眉鄉／苗栗縣南庄鄉界",
+    "level": 2,
+    "kind": "親子短串",
+    "peaks": "小百岳 No.029 獅頭山 492 m（行政區列苗栗，登山口跨新竹峨眉）",
+    "audience": "親子短串首選：古道平緩、寺廟多；幼兒牽好走石階",
+    "segments": [
+      {
+        "label": "勸化堂（獅頭）→ 望月亭（竹苗縣界，岔路登獅頭山 No.029）",
+        "dist": "獅山古道官方長度 4.9 km／低難度（新竹縣旅遊網）"
+      },
+      {
+        "label": "望月亭 → 靈霞洞／金剛寺／萬佛庵 → 獅山遊客中心（獅尾）",
+        "dist": "健行筆記 4.9 km／2 小時 20 分／落差 183 m；含登頂 A 進 B 出約 5.7–6.1 km"
+      }
+    ],
+    "total": "約 4.9–6.1 km（依是否登頂與起訖點）",
+    "climb": "落差約 183 m（估算）",
+    "time": "約 2–3 小時（含寺廟停留抓半天）",
+    "trailheads": "登山口：勸化堂（獅頭，南庄）；下山口：獅山遊客中心（獅尾，峨眉七星村）",
+    "transit": "台灣好行南庄線獅頭山古道口站；A 進 B 出需接駁車或兩地接送",
+    "supply": "沿途寺廟、獅山遊客中心有廁所／補給；自備水壺",
+    "caution": "石階雨後濕滑、夏季悶熱；寺廟區保持安靜",
+    "startQuery": "獅頭山勸化堂 苗栗縣南庄鄉獅山村",
+    "endQuery": "獅山遊客中心 新竹縣峨眉鄉七星村六寮60-8號",
+    "parkingTrailIds": [
+      "shitoushan"
+    ],
+    "waypoints": [
+      {
+        "name": "獅頭山勸化堂（登山口）",
+        "lat": 24.64251,
+        "lon": 121.00876
+      },
+      {
+        "name": "獅山遊客中心（下山口）",
+        "lat": 24.65599,
+        "lon": 121.02302
+      }
+    ],
+    "sourceLabel": "新竹縣旅遊網獅山古道／參山國家風景區",
+    "sourceUrl": "https://travel.hsinchu.gov.tw/Attraction/Content/r6W3veNdP42O",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%8D%85%E9%A0%AD%E5%B1%B1%E5%8B%B8%E5%8C%96%E5%A0%82%20%E8%8B%97%E6%A0%97%E7%B8%A3%E5%8D%97%E5%BA%84%E9%84%89%E7%8D%85%E5%B1%B1%E6%9D%91",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%8D%85%E5%B1%B1%E9%81%8A%E5%AE%A2%E4%B8%AD%E5%BF%83%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%B3%A8%E7%9C%89%E9%84%89%E4%B8%83%E6%98%9F%E6%9D%91%E5%85%AD%E5%AF%AE60-8%E8%99%9F",
+    "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E7%8D%85%E9%A0%AD%E5%B1%B1%E5%8B%B8%E5%8C%96%E5%A0%82%20%E8%8B%97%E6%A0%97%E7%B8%A3%E5%8D%97%E5%BA%84%E9%84%89%E7%8D%85%E5%B1%B1%E6%9D%91",
+    "parkingLots": [
+      {
+        "name": "獅山遊客中心停車場",
+        "fee": "free",
+        "feeLabel": "免費",
+        "note": "七星村六寮 60-8 號，免費（參山國家風景區管理處公告）",
+        "query": "獅山遊客中心停車場 新竹縣峨眉鄉",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%8D%85%E5%B1%B1%E9%81%8A%E5%AE%A2%E4%B8%AD%E5%BF%83%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%B3%A8%E7%9C%89%E9%84%89",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E7%8D%85%E5%B1%B1%E9%81%8A%E5%AE%A2%E4%B8%AD%E5%BF%83%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%B3%A8%E7%9C%89%E9%84%89"
+      },
+      {
+        "name": "勸化堂停車場",
+        "fee": "free",
+        "feeLabel": "免費",
+        "note": "免費",
+        "query": "獅頭山勸化堂停車場 新竹縣峨眉鄉",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%8D%85%E9%A0%AD%E5%B1%B1%E5%8B%B8%E5%8C%96%E5%A0%82%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%B3%A8%E7%9C%89%E9%84%89",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E7%8D%85%E9%A0%AD%E5%B1%B1%E5%8B%B8%E5%8C%96%E5%A0%82%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%B3%A8%E7%9C%89%E9%84%89"
+      }
+    ]
+  },
+  {
+    "id": "xby-matcha",
+    "name": "三角崙山抹茶山串（聖母登山步道＋三角崙小 O）",
+    "area": "宜蘭縣礁溪鄉（三角崙山表列新北坪林界）",
+    "level": 4,
+    "kind": "進階縱走",
+    "peaks": "小百岳 No.083 三角崙山（抹茶山）1029 m；另經三角崙東南峰 1000 m。進階延伸烘聖縱走經烘爐地山 1166 m（宜蘭，非小百岳，與中和烘爐地不同山）",
+    "audience": "進階成人與大童；最後陡上段不適合幼兒",
+    "segments": [
+      {
+        "label": "五峰旗風景區 → 產業道路 → 通天橋（撤退決策點）",
+        "dist": "產業道路約 3.7 km"
+      },
+      {
+        "label": "通天橋 → 聖母山莊（陡上階梯）→ 三角崙東南峰 → 三角崙山（No.083）",
+        "dist": "陡上約 1.6 km；聖母步道單程 5.6 km、來回 11.2 km／約 5 小時"
+      },
+      {
+        "label": "三角崙小 O 型回聖母山莊 → 原路下五峰旗；進階版烘聖縱走：櫻花陵園 → 烘爐地山 → 聖母山莊 → 三角崙 → 五峰旗",
+        "dist": "三角崙小 O 約 1.4 km／1 小時 10 分；烘聖縱走 14.3 km／爬升 939 m／約 8 小時 48 分（實走）"
+      }
+    ],
+    "total": "經典版約 12.8 km；烘聖進階版約 14.3 km（估算）",
+    "climb": "經典版約 1110 m；烘聖版約 939 m（估算，起點高度不同）",
+    "time": "經典版約 5–6 小時；烘聖版約 8–10 小時，備頭燈",
+    "trailheads": "登山口：五峰旗風景區（礁溪）；下山口同登山口（經典版）／櫻花陵園為烘聖版起點",
+    "transit": "礁溪轉運站／火車站公車至五峰旗（班次未查證）；櫻花陵園無公車需接駁",
+    "supply": "五峰旗風景區有廁所／商家；聖母山莊為避難小屋、水源狀況未查證；全程自備水糧",
+    "caution": "最後 1.6 km 階梯、三角崙段泥濘拉繩箭竹、芒草、曝曬、午後雷雨與雲霧；有消息稱步道曾封閉整修，出發前查宜蘭縣／礁溪鄉公告確認開放",
+    "startQuery": "五峰旗風景區停車場 聖母登山步道 宜蘭縣礁溪鄉",
+    "endQuery": "五峰旗風景區停車場 宜蘭縣礁溪鄉",
+    "parkingTrailIds": [
+      "matchashan"
+    ],
+    "waypoints": [
+      {
+        "name": "五峰旗風景區停車場（登山口）",
+        "lat": 24.83164,
+        "lon": 121.74784
+      },
+      {
+        "name": "聖母登山步道入口（五峰路91巷）",
+        "lat": 24.8331,
+        "lon": 121.74486
+      }
+    ],
+    "sourceLabel": "台灣山林悠遊網聖母登山步道／三角崙山查證整理",
+    "sourceUrl": "https://recreation.forest.gov.tw/Trail/RT?tr_id=009",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%BA%94%E5%B3%B0%E6%97%97%E9%A2%A8%E6%99%AF%E5%8D%80%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E8%81%96%E6%AF%8D%E7%99%BB%E5%B1%B1%E6%AD%A5%E9%81%93%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%BA%94%E5%B3%B0%E6%97%97%E9%A2%A8%E6%99%AF%E5%8D%80%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89",
+    "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E4%BA%94%E5%B3%B0%E6%97%97%E9%A2%A8%E6%99%AF%E5%8D%80%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E8%81%96%E6%AF%8D%E7%99%BB%E5%B1%B1%E6%AD%A5%E9%81%93%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89",
+    "parkingLots": [
+      {
+        "name": "五峰旗停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "五峰旗風景區，小型車 50 元／次、機車 20 元／次",
+        "query": "五峰旗停車場 宜蘭縣礁溪鄉",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%BA%94%E5%B3%B0%E6%97%97%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E4%BA%94%E5%B3%B0%E6%97%97%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%A4%81%E6%BA%AA%E9%84%89"
+      }
+    ]
+  },
+  {
+    "id": "xby-hongludi-tianshang",
+    "name": "烘爐地串天上山（南勢角山→天上山稜線，雙捷運）",
+    "area": "新北市中和・土城",
+    "level": 4,
+    "kind": "進階縱走",
+    "peaks": "小百岳 No.016 南勢角山（烘爐地山）302 m、No.018 天上山 430 m；另串外挖子山、五尖山、文筆山、將軍嶺、五城山（皆非小百岳）",
+    "audience": "進階成人；親子拆段：烘爐地單登或天上山桐花公園段",
+    "segments": [
+      {
+        "label": "捷運南勢角站 →（外挖子山支線可選）→ 南勢角山／烘爐地（No.016）→ 彩蝶社區",
+        "dist": "彩蝶社區有便利商店可補給／撤退"
+      },
+      {
+        "label": "彩蝶社區 → 五尖山 → 文筆山 → 將軍嶺 → 五城山",
+        "dist": "土徑拉繩段（五尖山）、芒草、墓園區段"
+      },
+      {
+        "label": "五城山 → 天上山（No.018）→ 承天禪寺／善息寺 → 捷運永寧站",
+        "dist": "全程超過 15 km／6–8 小時（估算）；中和＋土城環線約 7–7.5 小時口徑"
+      }
+    ],
+    "total": "超過 15 km（估算，來源不一）",
+    "climb": "總爬升未查證",
+    "time": "約 6–8 小時（估算）；備頭燈",
+    "trailheads": "登山口：捷運南勢角站／烘爐地南山福德宮；下山口：承天禪寺→捷運永寧站",
+    "transit": "雙捷運（南勢角站進、永寧站出）為最大優勢；彩蝶社區、石門路、承天禪寺接駁車可撤退",
+    "supply": "烘爐地福德宮、彩蝶社區便利商店、沿途寺廟；稜線自備水",
+    "caution": "土徑拉繩、芒草、墓園區段、夏季悶熱與午後雷雨；叉路多需離線地圖",
+    "startQuery": "烘爐地南山福德宮 新北市中和區興南路二段399巷",
+    "endQuery": "承天禪寺 新北市土城區承天路",
+    "parkingTrailIds": [
+      "hongludi",
+      "tianshangshan"
+    ],
+    "waypoints": [
+      {
+        "name": "捷運南勢角站（起點）",
+        "lat": 24.99009,
+        "lon": 121.50947
+      },
+      {
+        "name": "烘爐地南山福德宮（No.016）",
+        "lat": 24.97183,
+        "lon": 121.49759,
+        "ele": 302
+      },
+      {
+        "name": "承天禪寺（下山口）",
+        "lat": 24.95074,
+        "lon": 121.44618
+      }
+    ],
+    "sourceLabel": "運動部 i運動小百岳總表／烘爐地天上山查證整理",
+    "sourceUrl": "https://isports.sa.gov.tw/apps/TIS/TIS05/TIS0550M_03v1.aspx",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%83%98%E7%88%90%E5%9C%B0%E5%8D%97%E5%B1%B1%E7%A6%8F%E5%BE%B7%E5%AE%AE%20%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E8%88%88%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B5399%E5%B7%B7",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%89%BF%E5%A4%A9%E7%A6%AA%E5%AF%BA%20%E6%96%B0%E5%8C%97%E5%B8%82%E5%9C%9F%E5%9F%8E%E5%8D%80%E6%89%BF%E5%A4%A9%E8%B7%AF",
+    "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E7%83%98%E7%88%90%E5%9C%B0%E5%8D%97%E5%B1%B1%E7%A6%8F%E5%BE%B7%E5%AE%AE%20%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80%E8%88%88%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B5399%E5%B7%B7",
+    "parkingLots": [
+      {
+        "name": "南山福德宮停車場",
+        "fee": "free",
+        "feeLabel": "免費",
+        "note": "廟區立體停車場免費，約 2,000 個車位，可開車至上層避階梯",
+        "query": "烘爐地南山福德宮停車場 新北市中和區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%83%98%E7%88%90%E5%9C%B0%E5%8D%97%E5%B1%B1%E7%A6%8F%E5%BE%B7%E5%AE%AE%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E7%83%98%E7%88%90%E5%9C%B0%E5%8D%97%E5%B1%B1%E7%A6%8F%E5%BE%B7%E5%AE%AE%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%92%8C%E5%8D%80"
+      },
+      {
+        "name": "桐花公園第一停車場",
+        "fee": "free",
+        "feeLabel": "免費",
+        "note": "承天路桐花公園，免費",
+        "query": "桐花公園第一停車場 新北市土城區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%A1%90%E8%8A%B1%E5%85%AC%E5%9C%92%E7%AC%AC%E4%B8%80%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E5%9C%9F%E5%9F%8E%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E6%A1%90%E8%8A%B1%E5%85%AC%E5%9C%92%E7%AC%AC%E4%B8%80%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E5%9C%9F%E5%9F%8E%E5%8D%80"
+      }
+    ]
+  },
+  {
+    "id": "xby-feifeng",
+    "name": "飛鳳山串中坑山（觀日坪古道環狀）",
+    "area": "新竹縣芎林鄉",
+    "level": 2,
+    "kind": "親子短串",
+    "peaks": "小百岳 No.027 中坑山 462 m（官方名單寫飛鳳山，實為中坑山）；飛鳳山本峰 423 m 非小百岳，另串牛欄窩山 463 m",
+    "audience": "親子短串：5 歲＋可走環狀；幼兒走代勸堂–觀日亭短版",
+    "segments": [
+      {
+        "label": "代勸堂 → 飛鳳山 423 m → 觀日亭",
+        "dist": "代勸堂→中坑山約 1.734 km（實走分段）"
+      },
+      {
+        "label": "觀日亭 → 中坑山（No.027）→ 牛欄窩山 → 回代勸堂",
+        "dist": "飛鳳山–觀日坪古道環狀 6 km／2 小時 40 分／落差 265 m／低難度（健行筆記）"
+      }
+    ],
+    "total": "環狀約 6 km；延伸飛沙縱走半程至鹿寮坑更長（距離未查證）",
+    "climb": "落差約 265 m（估算）",
+    "time": "約 2 小時 40 分（環狀）",
+    "trailheads": "登山口：代勸堂（芎林鄉新鳳村）；下山口同登山口（環狀）",
+    "transit": "公車 1820／1820A／1821 至芎林站步行；觀日亭／代勸堂可下撤",
+    "supply": "代勸堂、第三停車場旁有廁所；攤販假日營業未查證，自備水",
+    "caution": "石階陡、中坑山後原始山徑、夏季悶熱。停車收費說法衝突（免費 vs 平日 50／假日 100），以現場公告為準",
+    "startQuery": "飛鳳山代勸堂 新竹縣芎林鄉",
+    "endQuery": "飛鳳山代勸堂 新竹縣芎林鄉",
+    "parkingTrailIds": [
+      "feifengshan"
+    ],
+    "waypoints": [
+      {
+        "name": "飛鳳山代勸堂（登山口）",
+        "lat": 24.76449,
+        "lon": 121.10814
+      }
+    ],
+    "sourceLabel": "健行筆記飛鳳山步道",
+    "sourceUrl": "https://hiking.biji.co/index.php?act=detail&id=593&q=trail",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%A3%9B%E9%B3%B3%E5%B1%B1%E4%BB%A3%E5%8B%B8%E5%A0%82%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%A3%9B%E9%B3%B3%E5%B1%B1%E4%BB%A3%E5%8B%B8%E5%A0%82%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89",
+    "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E9%A3%9B%E9%B3%B3%E5%B1%B1%E4%BB%A3%E5%8B%B8%E5%A0%82%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89",
+    "parkingLots": [
+      {
+        "name": "飛鳳山第一停車場",
+        "fee": "free",
+        "feeLabel": "免費",
+        "note": "免費；另有第二、第三停車場及代勸堂停車",
+        "query": "飛鳳山第一停車場 新竹縣芎林鄉",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%A3%9B%E9%B3%B3%E5%B1%B1%E7%AC%AC%E4%B8%80%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E9%A3%9B%E9%B3%B3%E5%B1%B1%E7%AC%AC%E4%B8%80%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89"
+      }
+    ]
+  },
+  {
+    "id": "xby-caoling-wankengtou",
+    "name": "草嶺古道串灣坑頭山桃源谷",
+    "area": "新北市貢寮・宜蘭縣頭城",
+    "level": 4,
+    "kind": "進階縱走",
+    "peaks": "小百岳 No.082 灣坑頭山 616 m；另經草嶺山、桃源谷草原（非小百岳）",
+    "audience": "進階成人與大童；親子只走草嶺古道遠望坑–埡口–大里段",
+    "segments": [
+      {
+        "label": "遠望坑口 → 草嶺古道 → 埡口（撤退決策點，下大里天公廟約 2.5–2.8 km）",
+        "dist": "草嶺古道全長 8.5 km／3–4 小時"
+      },
+      {
+        "label": "埡口 → 草嶺山 → 灣坑頭山（No.082）→ 石觀音鞍部",
+        "dist": "埡口→灣坑頭約 1.5 小時（體育署）；桃源谷草嶺線單程 4.5 km"
+      },
+      {
+        "label": "石觀音鞍部 → 桃源谷草原 → 大溪線下台鐵大溪站（或回埡口下大里）",
+        "dist": "全串估約 12–15 km／6–8 小時（估算加總，非官方）"
+      }
+    ],
+    "total": "約 12–15 km（估算，依起訖點）",
+    "climb": "總爬升未查證；稜線起伏、無遮陰",
+    "time": "約 6–8 小時（估算）；備頭燈",
+    "trailheads": "登山口：遠望坑口（貢寮）；下山口：大里天公廟或台鐵大溪站（桃源谷大溪線）",
+    "transit": "台鐵福隆／貢寮／大里／大溪站；埡口為主要撤退點",
+    "supply": "遠望坑、大里天公廟／遊客中心可補給；桃源谷廁所位置未查證；稜線無水源，攜足量飲水",
+    "caution": "芒花季 11–12 月人潮、稜線強風曝曬、靠海無護欄小心斷崖、牛群保持距離、石階濕滑；颱風後曾暫停開放，出發前查東北角管理處公告",
+    "startQuery": "草嶺古道遠望坑口 新北市貢寮區",
+    "endQuery": "大里天公廟 宜蘭縣頭城鎮濱海路七段33號",
+    "parkingTrailIds": [
+      "caoling"
+    ],
+    "waypoints": [
+      {
+        "name": "草嶺古道遠望坑口（登山口）",
+        "lat": 25.00279,
+        "lon": 121.92857
+      },
+      {
+        "name": "桃源谷草原",
+        "lat": 24.94269,
+        "lon": 121.89876
+      },
+      {
+        "name": "大里天公廟（下山口）",
+        "lat": 24.97008,
+        "lon": 121.92479
+      }
+    ],
+    "sourceLabel": "運動部 i運動灣坑頭山／東北角管理處草嶺古道",
+    "sourceUrl": "https://isports.sa.gov.tw/Apps/TIS/TIS05/TIS0550M_02V1.aspx?PKNO=81",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%8D%89%E5%B6%BA%E5%8F%A4%E9%81%93%E9%81%A0%E6%9C%9B%E5%9D%91%E5%8F%A3%20%E6%96%B0%E5%8C%97%E5%B8%82%E8%B2%A2%E5%AF%AE%E5%8D%80",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%87%8C%E5%A4%A9%E5%85%AC%E5%BB%9F%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E9%A0%AD%E5%9F%8E%E9%8E%AE%E6%BF%B1%E6%B5%B7%E8%B7%AF%E4%B8%83%E6%AE%B533%E8%99%9F",
+    "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E8%8D%89%E5%B6%BA%E5%8F%A4%E9%81%93%E9%81%A0%E6%9C%9B%E5%9D%91%E5%8F%A3%20%E6%96%B0%E5%8C%97%E5%B8%82%E8%B2%A2%E5%AF%AE%E5%8D%80",
+    "parkingLots": [
+      {
+        "name": "大里遊客中心停車場",
+        "fee": "free",
+        "feeLabel": "免費",
+        "note": "大里天公廟旁，免費",
+        "query": "大里遊客中心停車場 宜蘭縣頭城鎮",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%87%8C%E9%81%8A%E5%AE%A2%E4%B8%AD%E5%BF%83%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E9%A0%AD%E5%9F%8E%E9%8E%AE",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%A4%A7%E9%87%8C%E9%81%8A%E5%AE%A2%E4%B8%AD%E5%BF%83%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E9%A0%AD%E5%9F%8E%E9%8E%AE"
+      },
+      {
+        "name": "遠望坑口停車場",
+        "fee": "free",
+        "feeLabel": "免費",
+        "note": "貢寮端入口，免費",
+        "query": "草嶺古道遠望坑口停車場 新北市貢寮區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%8D%89%E5%B6%BA%E5%8F%A4%E9%81%93%E9%81%A0%E6%9C%9B%E5%9D%91%E5%8F%A3%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E8%B2%A2%E5%AF%AE%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E8%8D%89%E5%B6%BA%E5%8F%A4%E9%81%93%E9%81%A0%E6%9C%9B%E5%9D%91%E5%8F%A3%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E8%B2%A2%E5%AF%AE%E5%8D%80"
+      }
+    ]
+  }
+]

@@ -1,0 +1,738 @@
+[
+  {
+    "id": "link-huanqi-taipei",
+    "name": "環騎台北（河濱大環線）",
+    "area": "台北市全河濱",
+    "level": 4,
+    "kind": "進階長串",
+    "audience": "有長距離經驗的成人；親子建議切段騎或參加輕鬆騎累積制",
+    "segments": [
+      {
+        "label": "大稻埕 → 社子島入口 → 基隆河左岸（大佳→彩虹橋／南港）",
+        "dist": "基隆河左岸全長 22.2 km（官方），本段為其子段"
+      },
+      {
+        "label": "南港經貿疏散門 → 研究院路／福德坑（山路爬坡）→ 木柵動物園／道南",
+        "dist": "非河濱專用道，市區／山路替代段"
+      },
+      {
+        "label": "景美溪 → 公館／古亭 → 華江 → 回大稻埕",
+        "dist": "景美溪右岸 8.1 km、新店溪台北側 8.5 km（官方段長）"
+      }
+    ],
+    "total": "約 66 km（官方挑戰騎口徑；112 km 為河濱路網總長、58.8 km 為舊環狀線口徑，勿混用）",
+    "climb": "官方總爬升未查證；河濱段平坦，福德坑為全程主要爬坡",
+    "time": "騎乘約 4.4–5.5 小時（12–15 km/h 估算），含休息抓 6–7 小時",
+    "transit": "捷運撤退點多：北門／大橋頭（大稻埕）、圓山、松山、南港展覽館、動物園、公館、龍山寺；水利處河濱租借站有大稻埕、大佳、彩虹、木柵、公館水岸等（非 YouBike 系統，YouBike 逐站站名未查證）",
+    "supply": "河濱公園多有廁所但逐點未查證；大稻埕碼頭市集、公館商圈可補給",
+    "caution": "南港–木柵非專用道、含市區混行與爬坡；河濱常有短期銑鋪施工封閉公告，出發前查水利處最新公告",
+    "startQuery": "大稻埕碼頭 台北市大同區",
+    "endQuery": "大稻埕碼頭 台北市大同區",
+    "parkingRouteIds": [
+      "bike-dadaocheng"
+    ],
+    "sourceLabel": "臺北市政府／水利工程處",
+    "sourceUrl": "https://www.gov.taipei/News_Content.aspx?n=446258303976F571&sms=BA3D063F7F121B08&s=19A3D677204E1DC8",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E7%A8%BB%E5%9F%95%E7%A2%BC%E9%A0%AD%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E7%A8%BB%E5%9F%95%E7%A2%BC%E9%A0%AD%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80",
+    "cyclingNavUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%A4%A7%E7%A8%BB%E5%9F%95%E7%A2%BC%E9%A0%AD%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80&destination=%E5%A4%A7%E7%A8%BB%E5%9F%95%E7%A2%BC%E9%A0%AD%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80&travelmode=bicycling",
+    "parkingLots": [
+      {
+        "name": "五號水門堤外停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "鄭州路／民生西路底，69 格，平日 30–40 元／時、假日 40 元／時",
+        "query": "五號水門堤外停車場 台北市大同區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%BA%94%E8%99%9F%E6%B0%B4%E9%96%80%E5%A0%A4%E5%A4%96%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E4%BA%94%E8%99%9F%E6%B0%B4%E9%96%80%E5%A0%A4%E5%A4%96%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80"
+      },
+      {
+        "name": "大稻埕公園地下停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "歸綏街 243 號，平日 40 元／時、假日 50 元／時",
+        "query": "大稻埕公園地下停車場 歸綏街243號 台北市大同區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E7%A8%BB%E5%9F%95%E5%85%AC%E5%9C%92%E5%9C%B0%E4%B8%8B%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%AD%B8%E7%B6%8F%E8%A1%97243%E8%99%9F%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%A4%A7%E7%A8%BB%E5%9F%95%E5%85%AC%E5%9C%92%E5%9C%B0%E4%B8%8B%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%AD%B8%E7%B6%8F%E8%A1%97243%E8%99%9F%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80"
+      }
+    ]
+  },
+  {
+    "id": "link-tamsui-bali",
+    "name": "淡水河左右岸：大稻埕→關渡→淡水／八里",
+    "area": "台北市→新北市淡水・八里",
+    "level": 2,
+    "kind": "親子短串",
+    "audience": "新手、10 歲以上親子；幼兒建議只騎大稻埕–社子或關渡–淡水短段",
+    "segments": [
+      {
+        "label": "A 大稻埕碼頭 → 延平河濱 → 社子島島頭 → 關渡碼頭",
+        "dist": "約 10–12 km（估算）"
+      },
+      {
+        "label": "B 金色水岸：關渡 → 竹圍 → 紅樹林 → 淡水老街",
+        "dist": "約 7 km（估算；金色水岸全線官方口徑 15–16.7 km 不一，非本子段）"
+      },
+      {
+        "label": "C（替代收尾）關渡大橋過橋 → 八里左岸 → 八里渡船頭，再搭渡船回淡水閉合成環",
+        "dist": "八里左岸全線約 14 km（官方），本段為其子段"
+      }
+    ],
+    "total": "大稻埕→淡水約 17–19 km（估算）；大稻埕→關渡→八里渡船頭約 24–26 km（估算）",
+    "climb": "官方未查證；河濱平坦，橋樑牽引道坡道為主要起伏",
+    "time": "全串騎乘約 1.6–2.2 小時（估算），含休息抓半天",
+    "transit": "捷運關渡、竹圍、紅樹林、淡水站可撤退（關渡／竹圍站步行約 15 分或周邊 YouBike，站名未查證）；八里端無捷運，靠渡船或公車，撤退較弱",
+    "supply": "關渡宮、淡水老街、八里渡船頭有商家可補給；廁所逐點未查證",
+    "caution": "關渡大橋有自行車連接／牽引道，建議牽車上下、橋面與機車道相鄰留意；金色水岸優化工程分段施工至 2027 年（紅樹林、沙崙段），可能封閉改道，出發前查新北高灘處公告；假日老街擁擠牽行",
+    "startQuery": "大稻埕碼頭 台北市大同區",
+    "endQuery": "淡水老街 新北市淡水區",
+    "parkingRouteIds": [
+      "bike-dadaocheng",
+      "bike-bali"
+    ],
+    "sourceLabel": "新北市觀光旅遊網",
+    "sourceUrl": "https://newtaipei.travel/zh-tw/column/663",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E7%A8%BB%E5%9F%95%E7%A2%BC%E9%A0%AD%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B7%A1%E6%B0%B4%E8%80%81%E8%A1%97%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80",
+    "cyclingNavUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%A4%A7%E7%A8%BB%E5%9F%95%E7%A2%BC%E9%A0%AD%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80&destination=%E6%B7%A1%E6%B0%B4%E8%80%81%E8%A1%97%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80&travelmode=bicycling",
+    "parkingLots": [
+      {
+        "name": "五號水門堤外停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "鄭州路／民生西路底，69 格，平日 30–40 元／時、假日 40 元／時",
+        "query": "五號水門堤外停車場 台北市大同區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%BA%94%E8%99%9F%E6%B0%B4%E9%96%80%E5%A0%A4%E5%A4%96%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E4%BA%94%E8%99%9F%E6%B0%B4%E9%96%80%E5%A0%A4%E5%A4%96%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80"
+      },
+      {
+        "name": "大稻埕公園地下停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "歸綏街 243 號，平日 40 元／時、假日 50 元／時",
+        "query": "大稻埕公園地下停車場 歸綏街243號 台北市大同區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E7%A8%BB%E5%9F%95%E5%85%AC%E5%9C%92%E5%9C%B0%E4%B8%8B%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%AD%B8%E7%B6%8F%E8%A1%97243%E8%99%9F%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%A4%A7%E7%A8%BB%E5%9F%95%E5%85%AC%E5%9C%92%E5%9C%B0%E4%B8%8B%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%AD%B8%E7%B6%8F%E8%A1%97243%E8%99%9F%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80"
+      },
+      {
+        "name": "渡船頭平面停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "龍米路二段 156 號對面，計次平日 50 元、假日 90 元",
+        "query": "渡船頭平面停車場 龍米路二段 新北市八里區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B8%A1%E8%88%B9%E9%A0%AD%E5%B9%B3%E9%9D%A2%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E9%BE%8D%E7%B1%B3%E8%B7%AF%E4%BA%8C%E6%AE%B5%20%E6%96%B0%E5%8C%97%E5%B8%82%E5%85%AB%E9%87%8C%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E6%B8%A1%E8%88%B9%E9%A0%AD%E5%B9%B3%E9%9D%A2%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E9%BE%8D%E7%B1%B3%E8%B7%AF%E4%BA%8C%E6%AE%B5%20%E6%96%B0%E5%8C%97%E5%B8%82%E5%85%AB%E9%87%8C%E5%8D%80"
+      },
+      {
+        "name": "左岸公園停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "觀海大道 36 號旁，付費（費率來源不一，約 30 元／時、假日 40 元／時，以現場公告為準）",
+        "query": "八里左岸公園停車場 觀海大道36號 新北市八里區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%85%AB%E9%87%8C%E5%B7%A6%E5%B2%B8%E5%85%AC%E5%9C%92%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E8%A7%80%E6%B5%B7%E5%A4%A7%E9%81%9336%E8%99%9F%20%E6%96%B0%E5%8C%97%E5%B8%82%E5%85%AB%E9%87%8C%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%85%AB%E9%87%8C%E5%B7%A6%E5%B2%B8%E5%85%AC%E5%9C%92%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E8%A7%80%E6%B5%B7%E5%A4%A7%E9%81%9336%E8%99%9F%20%E6%96%B0%E5%8C%97%E5%B8%82%E5%85%AB%E9%87%8C%E5%8D%80"
+      }
+    ]
+  },
+  {
+    "id": "link-keelung-tamsui",
+    "name": "基隆河串淡水河：彩虹橋→大佳→社子島→關渡→淡水",
+    "area": "台北市松山→新北市淡水",
+    "level": 3,
+    "kind": "進階長串",
+    "audience": "新手進階、國中以上親子",
+    "segments": [
+      {
+        "label": "彩虹橋 → 基隆河左岸觀山 → 大佳 → 圓山 → 百齡 → 社子島",
+        "dist": "左岸全長 22.2 km（官方，騎乘約 90 分），彩虹橋→關渡子段估算 18–22 km"
+      },
+      {
+        "label": "社子島島頭 → 關渡 → 金色水岸 → 淡水",
+        "dist": "關渡→淡水約 7 km（估算）"
+      }
+    ],
+    "total": "約 25–29 km（估算）；南港起點再加約 3–5 km（估算）",
+    "climb": "未查證；官方描述平坦河濱",
+    "time": "騎乘約 1.7–2.4 小時（估算）",
+    "transit": "捷運松山、圓山、劍潭、士林、關渡、淡水可撤退；水利處租借站彩虹（假日）、大佳、美堤、關渡；YouBike 逐站站名未查證",
+    "supply": "大佳、美堤河濱公園為主要休息點；廁所逐點未查證，自備水壺",
+    "caution": "彩虹橋為行人自行車專用橋；社子–關渡段風大遮蔭少；此線常有短期施工封閉公告，出發前必查水利處",
+    "startQuery": "彩虹橋 饒河街疏散門 台北市松山區",
+    "endQuery": "淡水老街 新北市淡水區",
+    "parkingRouteIds": [
+      "bike-caihong"
+    ],
+    "sourceLabel": "臺北市水利工程處",
+    "sourceUrl": "https://heo.gov.taipei/cp.aspx?n=E8DE4F6D074A4ADD",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%BD%A9%E8%99%B9%E6%A9%8B%20%E9%A5%92%E6%B2%B3%E8%A1%97%E7%96%8F%E6%95%A3%E9%96%80%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B7%A1%E6%B0%B4%E8%80%81%E8%A1%97%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80",
+    "cyclingNavUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%BD%A9%E8%99%B9%E6%A9%8B%20%E9%A5%92%E6%B2%B3%E8%A1%97%E7%96%8F%E6%95%A3%E9%96%80%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80&destination=%E6%B7%A1%E6%B0%B4%E8%80%81%E8%A1%97%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80&travelmode=bicycling",
+    "parkingLots": [
+      {
+        "name": "彩虹河濱公園堤外停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "民權大橋至麥帥一橋間堤外，小型車計次 30 元／次（09–17 時）",
+        "query": "彩虹河濱公園堤外停車場 台北市松山區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%BD%A9%E8%99%B9%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92%E5%A0%A4%E5%A4%96%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%BD%A9%E8%99%B9%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92%E5%A0%A4%E5%A4%96%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80"
+      }
+    ]
+  },
+  {
+    "id": "link-xindian-dahan",
+    "name": "新店溪串大漢溪：碧潭→華江橋→新莊／樹林→鶯歌",
+    "area": "新北市新店→板橋→鶯歌",
+    "level": 3,
+    "kind": "進階長串",
+    "audience": "進階成人、國中以上；親子建議碧潭–公館或華江–新月橋短段",
+    "segments": [
+      {
+        "label": "碧潭 → 陽光運動公園 → 秀朗橋 → 永和／中和河濱 → 華江橋",
+        "dist": "華江橋–碧潭 16 km（新北官方）"
+      },
+      {
+        "label": "華江橋過橋 → 大漢溪右岸（浮洲→土城→三峽）或新月橋換左岸（新莊→樹林→鶯歌）",
+        "dist": "大漢溪右岸長福橋–華江橋 19.5 km、左岸桃園市界–三重 24.7 km（新北官方全段）"
+      }
+    ],
+    "total": "碧潭→鶯歌約 35–40 km（估算，依換岸點而異；16+24.7 起訖不重合不可直接相加）",
+    "climb": "未查證；河濱平坦，華江橋／新月橋牽引道為起伏點",
+    "time": "騎乘約 2.3–3.3 小時（估算）",
+    "transit": "捷運新店（碧潭）、景美、公館、江子翠、新莊、頭前庄；台鐵浮洲、樹林、山佳、鶯歌；YouBike 站名未查證（起訖站見下方停車與原路線卡）",
+    "supply": "浮洲橋租借站有廁所飲水（路網資料）；其餘補給廁所未查證，自備足量",
+    "caution": "華江橋有自行車牽引道／專用道（1:12 斜坡），橋上人行道段需牽行；大漢橋無自行車道，勿由此換岸，換岸用新月橋或華江橋",
+    "startQuery": "碧潭風景區 新北市新店區",
+    "endQuery": "鶯歌火車站 新北市鶯歌區",
+    "parkingRouteIds": [
+      "bike-xindian"
+    ],
+    "sourceLabel": "新北市觀光旅遊網",
+    "sourceUrl": "https://newtaipei.travel/zh-tw/column/663",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A2%A7%E6%BD%AD%E9%A2%A8%E6%99%AF%E5%8D%80%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%B6%AF%E6%AD%8C%E7%81%AB%E8%BB%8A%E7%AB%99%20%E6%96%B0%E5%8C%97%E5%B8%82%E9%B6%AF%E6%AD%8C%E5%8D%80",
+    "cyclingNavUrl": "https://www.google.com/maps/dir/?api=1&origin=%E7%A2%A7%E6%BD%AD%E9%A2%A8%E6%99%AF%E5%8D%80%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80&destination=%E9%B6%AF%E6%AD%8C%E7%81%AB%E8%BB%8A%E7%AB%99%20%E6%96%B0%E5%8C%97%E5%B8%82%E9%B6%AF%E6%AD%8C%E5%8D%80&travelmode=bicycling",
+    "parkingLots": [
+      {
+        "name": "華江區停車場（華江橋端）",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "華江橋至華翠水門堤外，355 格，假日 20 元／時、平日與夜間 10 元／時",
+        "query": "華江區停車場 新北市板橋區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%8F%AF%E6%B1%9F%E5%8D%80%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E8%8F%AF%E6%B1%9F%E5%8D%80%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80"
+      },
+      {
+        "name": "碧潭東岸停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "環河路 29 巷旁，86 格，40 元／時（西岸停車場同價）",
+        "query": "碧潭東岸停車場 環河路 新北市新店區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A2%A7%E6%BD%AD%E6%9D%B1%E5%B2%B8%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E7%92%B0%E6%B2%B3%E8%B7%AF%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E7%A2%A7%E6%BD%AD%E6%9D%B1%E5%B2%B8%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E7%92%B0%E6%B2%B3%E8%B7%AF%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80"
+      }
+    ]
+  },
+  {
+    "id": "link-yingge-shimen",
+    "name": "大漢溪串三鶯大溪石門：鶯歌→中庄→大溪老街→石門水庫",
+    "area": "新北市鶯歌→桃園市大溪",
+    "level": 3,
+    "kind": "進階長串",
+    "audience": "大童親子分段（鶯歌–大溪）、進階全串到石門",
+    "segments": [
+      {
+        "label": "鶯歌陶瓷博物館 → 三鶯龍窯橋 → 大漢溪左岸 → 中庄調整池 → 大溪河濱公園",
+        "dist": "大鶯綠野景觀自行車道 7.5 km（官方）；鶯歌→大溪河濱實騎約 12–13 km（估算）"
+      },
+      {
+        "label": "大溪橋牽行上大溪老街（補給休息）",
+        "dist": "銜接段約 1–2 km（估算）"
+      },
+      {
+        "label": "回左岸旭日路自行車道 → 溪洲大橋 → 石門水庫",
+        "dist": "旭日路自行車道 8.4 km（桃園市水務局，2026-01-22 通車）"
+      }
+    ],
+    "total": "約 21–23 km（估算）；官方宣稱石門→鶯歌→淡水八里約 60 km 水岸廊道成形",
+    "climb": "官方未查證；左岸平坦，往石門壩頂／老街上橋有坡",
+    "time": "騎乘約 1.4–1.9 小時（估算，不含老街停留）",
+    "transit": "台鐵鶯歌站（步行約 700 m 至車道入口，遊記口徑）；大溪、石門無台鐵靠公車；YouBike 石門水庫坪林管制站有站（見原路線卡）",
+    "supply": "鶯歌老街、中庄調整池、大溪老街有商家；廁所逐點未查證",
+    "caution": "三鶯大橋、武嶺橋下穿越續行不必上橋；大溪橋上老街需牽行；中庄吊橋須牽行且對岸無完整車道、往大溪勿過橋；旭日路旁有清淤重車主車道，留在自行車道內、路口留意清淤車；中庄一帶有產業道路共線段",
+    "startQuery": "鶯歌陶瓷博物館 新北市鶯歌區",
+    "endQuery": "石門水庫坪林收費站 桃園市大溪區",
+    "parkingRouteIds": [
+      "bike-daying",
+      "bike-shimen"
+    ],
+    "sourceLabel": "桃園觀光導覽網／桃園市水務局",
+    "sourceUrl": "https://wrb.tycg.gov.tw/News_Content.aspx?n=10829&s=1604721",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%B6%AF%E6%AD%8C%E9%99%B6%E7%93%B7%E5%8D%9A%E7%89%A9%E9%A4%A8%20%E6%96%B0%E5%8C%97%E5%B8%82%E9%B6%AF%E6%AD%8C%E5%8D%80",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E9%96%80%E6%B0%B4%E5%BA%AB%E5%9D%AA%E6%9E%97%E6%94%B6%E8%B2%BB%E7%AB%99%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80",
+    "cyclingNavUrl": "https://www.google.com/maps/dir/?api=1&origin=%E9%B6%AF%E6%AD%8C%E9%99%B6%E7%93%B7%E5%8D%9A%E7%89%A9%E9%A4%A8%20%E6%96%B0%E5%8C%97%E5%B8%82%E9%B6%AF%E6%AD%8C%E5%8D%80&destination=%E7%9F%B3%E9%96%80%E6%B0%B4%E5%BA%AB%E5%9D%AA%E6%9E%97%E6%94%B6%E8%B2%BB%E7%AB%99%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80&travelmode=bicycling",
+    "parkingLots": [
+      {
+        "name": "中庄調整池臨時停車場",
+        "fee": "free",
+        "feeLabel": "免費",
+        "note": "調整池左岸，免費",
+        "query": "中庄調整池停車場 桃園市大溪區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%BA%84%E8%AA%BF%E6%95%B4%E6%B1%A0%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E4%B8%AD%E5%BA%84%E8%AA%BF%E6%95%B4%E6%B1%A0%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80"
+      },
+      {
+        "name": "橋頭停車場（大溪橋旁）",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "小車 50 元／次",
+        "query": "大溪橋頭停車場 桃園市大溪區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%BA%AA%E6%A9%8B%E9%A0%AD%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%A4%A7%E6%BA%AA%E6%A9%8B%E9%A0%AD%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80"
+      },
+      {
+        "name": "石門水庫園區停車場（南苑／碼頭等）",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "入園費含停車，08–17 時小客車 120 元／日、機車 50 元／日",
+        "query": "石門水庫南苑停車場 桃園市大溪區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E9%96%80%E6%B0%B4%E5%BA%AB%E5%8D%97%E8%8B%91%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E7%9F%B3%E9%96%80%E6%B0%B4%E5%BA%AB%E5%8D%97%E8%8B%91%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E6%BA%AA%E5%8D%80"
+      }
+    ]
+  },
+  {
+    "id": "link-nankan-zhuwei",
+    "name": "桃園南崁溪／桃林鐵馬道串竹圍漁港海岸",
+    "area": "桃園市龜山→蘆竹→大園竹圍",
+    "level": 3,
+    "kind": "進階長串",
+    "audience": "新手成人；親子建議桃林市區段或南崁溪公園段短騎",
+    "segments": [
+      {
+        "label": "甲線南崁溪：龜山中正公園 → 桃園市區河濱公園群 → 蘆竹 → 坑口 → 竹圍漁港",
+        "dist": "約 22 km（官方口徑）；實騎含繞路約 26.1 km（估算），口徑衝突並列"
+      },
+      {
+        "label": "乙線桃林鐵馬道（與甲線平行，非相加）：龜山萬壽路二段 → 桃園 → 蘆竹山鼻／海湖 → 台 61 線 → 海岸",
+        "dist": "已完成 14.8 km（官方），路廊全長 15.8–16 km 口徑"
+      }
+    ],
+    "total": "甲線約 22–26 km／乙線約 14.8 km（兩條平行廊道擇一騎，勿相加）",
+    "climb": "南崁溪約 145 m（非官方估算）；桃林未查證",
+    "time": "南崁全線騎乘約 1.5–2.2 小時；桃林約 1.0–1.2 小時（估算）",
+    "transit": "機場捷運坑口、山鼻站近線；台鐵桃園站近桃林南端；YouBike 起訖站見原路線卡（南崁溪長壽路口、桃林鐵馬道成功陸橋等）",
+    "supply": "竹圍漁港直銷中心可補給；桃林第五期設廁所／維修站（市府新聞）；其餘廁所未查證",
+    "caution": "南崁溪下游曾有約 1.6–5 km 路線中斷／改走一般道路段（2022 年施工繞路，現況未查證）；桃林多路口穿越與人行共用，路口停看牽行；竹圍漁港港區內可能無 YouBike 站需至鄰近公園站還車；海岸段強風；台 61 銜接段陸續完成中，出發前查桃園市府公告",
+    "startQuery": "南崁一號橋 桃園市龜山區",
+    "endQuery": "竹圍漁港 桃園市大園區",
+    "parkingRouteIds": [
+      "bike-nankan",
+      "bike-taolin"
+    ],
+    "sourceLabel": "桃園觀光導覽網",
+    "sourceUrl": "https://travel.tycg.gov.tw/zh-tw/travel/bicycle",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E5%B4%81%E4%B8%80%E8%99%9F%E6%A9%8B%20%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%9C%E5%B1%B1%E5%8D%80",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E5%9C%8D%E6%BC%81%E6%B8%AF%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E5%9C%92%E5%8D%80",
+    "cyclingNavUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8D%97%E5%B4%81%E4%B8%80%E8%99%9F%E6%A9%8B%20%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%9C%E5%B1%B1%E5%8D%80&destination=%E7%AB%B9%E5%9C%8D%E6%BC%81%E6%B8%AF%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%A4%A7%E5%9C%92%E5%8D%80&travelmode=bicycling",
+    "parkingLots": [
+      {
+        "name": "中興里停車場（龜山端）",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "距南崁一號橋步行約 3 分鐘，半小時 15 元、上限 100 元；橋旁僅路邊停車",
+        "query": "中興里停車場 桃園市龜山區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E8%88%88%E9%87%8C%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%9C%E5%B1%B1%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E4%B8%AD%E8%88%88%E9%87%8C%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%9C%E5%B1%B1%E5%8D%80"
+      },
+      {
+        "name": "南崁公一地下停車場（蘆竹市區備案）",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "20 元／時，距南崁溪橋距離未查證；橋旁僅路邊停車",
+        "query": "南崁公一地下停車場 桃園市蘆竹區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E5%B4%81%E5%85%AC%E4%B8%80%E5%9C%B0%E4%B8%8B%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%A1%83%E5%9C%92%E5%B8%82%E8%98%86%E7%AB%B9%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%8D%97%E5%B4%81%E5%85%AC%E4%B8%80%E5%9C%B0%E4%B8%8B%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%A1%83%E5%9C%92%E5%B8%82%E8%98%86%E7%AB%B9%E5%8D%80"
+      },
+      {
+        "name": "廊道無附設停車場（桃園端備案：成功路三段周邊停車場）",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "三聖停車場一帶付費，平日約 30 元／時、假日約 40 元／時；成功路三段路邊格 15 元／半小時",
+        "query": "成功路三段 停車場 桃園市桃園區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%88%90%E5%8A%9F%E8%B7%AF%E4%B8%89%E6%AE%B5%20%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E6%88%90%E5%8A%9F%E8%B7%AF%E4%B8%89%E6%AE%B5%20%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80"
+      },
+      {
+        "name": "南山路三段廣停一停車場（蘆竹端）",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "14 格，付費（費率來源不一，約 20–40 元，以現場公告為準）",
+        "query": "南山路三段廣停一停車場 桃園市蘆竹區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E5%B1%B1%E8%B7%AF%E4%B8%89%E6%AE%B5%E5%BB%A3%E5%81%9C%E4%B8%80%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%A1%83%E5%9C%92%E5%B8%82%E8%98%86%E7%AB%B9%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%8D%97%E5%B1%B1%E8%B7%AF%E4%B8%89%E6%AE%B5%E5%BB%A3%E5%81%9C%E4%B8%80%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%A1%83%E5%9C%92%E5%B8%82%E8%98%86%E7%AB%B9%E5%8D%80"
+      }
+    ]
+  },
+  {
+    "id": "link-hsinchu-touqian",
+    "name": "新竹海岸串頭前溪：香山→南寮→頭前溪南岸→竹東",
+    "area": "新竹市香山→南寮→新竹縣竹東",
+    "level": 3,
+    "kind": "進階長串",
+    "audience": "進階成人；親子建議南寮–香山濕地折返短段",
+    "segments": [
+      {
+        "label": "香山／南港賞鳥區 → 香山濕地 → 港南運河 → 南寮漁港（分岔點）",
+        "dist": "十七公里海岸線約 17 km（新竹市官方，南寮–南港）"
+      },
+      {
+        "label": "南寮 → 頭前溪左岸（新竹市側）→ 縣市界",
+        "dist": "市側段約 12 km（估算）"
+      },
+      {
+        "label": "頭前溪南岸經典自行車道 → 中正橋下 → 台 68 橋下 → 竹東河濱公園",
+        "dist": "17.2 km（新竹縣政府，2020-12-17 完工，官方宣稱西接新竹市左岸至 17 公里海岸線）"
+      }
+    ],
+    "total": "南寮→竹東約 29 km（估算）；香山→南寮→竹東全串約 46 km（估算；勿把 17+17.2 直接當南寮–竹東）",
+    "climb": "官方未查證；海岸平坦，頭前溪二重埔段有迴旋鋼構橋降坡（高低差 26 m 瓶頸段，縣府說明）",
+    "time": "南寮–竹東騎乘約 1.9–2.4 小時；全串約 3.1–3.8 小時（估算）",
+    "transit": "台鐵香山、三姓橋站近海岸南段；竹東站／內灣線近終點；南寮無台鐵靠公車；YouBike 起訖站見原路線卡",
+    "supply": "南寮旅遊服務中心、漁港市集可補給；沿線廁所逐點未查證",
+    "caution": "南寮銜接頭前溪靠新竹市左岸自行車道，縣府宣稱已串連，但漁港內部穿越動線未查證，依現場指標；海岸海山漁港一帶約 3 km 道路混行段（索引量測）；新竹海風強逆風費力；彩虹小橋維修完工公告未查證，出發前確認",
+    "startQuery": "南寮漁港 新竹市北區南寮街261號",
+    "endQuery": "竹東河濱公園 新竹縣竹東鎮",
+    "parkingRouteIds": [
+      "bike-hsinchu17",
+      "bike-touqian"
+    ],
+    "sourceLabel": "新竹縣政府（頭前溪南岸）",
+    "sourceUrl": "https://dda.hsinchu.gov.tw/News_Content.aspx?n=3386&s=231760",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E5%AF%AE%E6%BC%81%E6%B8%AF%20%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80%E5%8D%97%E5%AF%AE%E8%A1%97261%E8%99%9F",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E6%9D%B1%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E6%9D%B1%E9%8E%AE",
+    "cyclingNavUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8D%97%E5%AF%AE%E6%BC%81%E6%B8%AF%20%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80%E5%8D%97%E5%AF%AE%E8%A1%97261%E8%99%9F&destination=%E7%AB%B9%E6%9D%B1%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E6%9D%B1%E9%8E%AE&travelmode=bicycling",
+    "parkingLots": [
+      {
+        "name": "新竹漁港第一停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "229 格，24 小時，30 元／時（週一至四上限 100 元）",
+        "query": "新竹漁港第一停車場 新竹市北區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E6%BC%81%E6%B8%AF%E7%AC%AC%E4%B8%80%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E7%AB%B9%E6%BC%81%E6%B8%AF%E7%AC%AC%E4%B8%80%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80"
+      },
+      {
+        "name": "新竹漁港第二停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "522 格，24 小時，費率同第一停車場",
+        "query": "新竹漁港第二停車場 新竹市北區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E6%BC%81%E6%B8%AF%E7%AC%AC%E4%BA%8C%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E7%AB%B9%E6%BC%81%E6%B8%AF%E7%AC%AC%E4%BA%8C%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80"
+      },
+      {
+        "name": "日落大道停車場（香山端）",
+        "fee": "free",
+        "feeLabel": "免費",
+        "note": "賞蟹步道附近，免費，步行約 3 分鐘",
+        "query": "香山濕地日落大道停車場 新竹市香山區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%A6%99%E5%B1%B1%E6%BF%95%E5%9C%B0%E6%97%A5%E8%90%BD%E5%A4%A7%E9%81%93%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E7%AB%B9%E5%B8%82%E9%A6%99%E5%B1%B1%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E9%A6%99%E5%B1%B1%E6%BF%95%E5%9C%B0%E6%97%A5%E8%90%BD%E5%A4%A7%E9%81%93%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E7%AB%B9%E5%B8%82%E9%A6%99%E5%B1%B1%E5%8D%80"
+      },
+      {
+        "name": "千甲端附近停車場（未查證名稱）",
+        "fee": "unknown",
+        "feeLabel": "收費未查證",
+        "note": "千甲里端未查證到具體公有停車場，收費未查證，點地圖看附近停車場",
+        "query": "千甲火車站 停車場 新竹市東區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E7%94%B2%E7%81%AB%E8%BB%8A%E7%AB%99%20%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%8D%83%E7%94%B2%E7%81%AB%E8%BB%8A%E7%AB%99%20%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E7%AB%B9%E5%B8%82%E6%9D%B1%E5%8D%80"
+      },
+      {
+        "name": "竹東河濱公園停車場",
+        "fee": "free",
+        "feeLabel": "免費",
+        "note": "園區停車，免費（旅遊資訊說法，現場為準）",
+        "query": "竹東河濱公園停車場 新竹縣竹東鎮",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E6%9D%B1%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E6%9D%B1%E9%8E%AE",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E7%AB%B9%E6%9D%B1%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E6%9D%B1%E9%8E%AE"
+      }
+    ]
+  },
+  {
+    "id": "link-dongshan-zhuangwei",
+    "name": "宜蘭冬山河串濱海：冬山站→親水公園→清水大閘門→壯圍沙丘",
+    "area": "宜蘭縣冬山→五結→壯圍",
+    "level": 3,
+    "kind": "親子短串",
+    "audience": "冬山–清水段親子全齡；串壯圍段因銜接未完全查證，適合大童以上",
+    "segments": [
+      {
+        "label": "冬山車站 → 冬山河岸 → 五十二甲濕地 → 親水公園 → 傳藝中心 → 清水防潮閘門",
+        "dist": "單程 9 km（宜蘭勁好玩）；兩岸環線約 18–24 km 口徑衝突"
+      },
+      {
+        "label": "清水閘門 →（新水自行車道 3.1 km／蘭陽溪南岸約 8 km）→ 跨蘭陽溪 → 東港／壯圍濱海 → 壯圍沙丘",
+        "dist": "濱海北線 13.5 km、南線新水段 3.1 km（官方段長）；中段跨蘭陽溪口銜接未查證"
+      }
+    ],
+    "total": "冬山→壯圍沙丘約 20 km 以上（估算）；⚠️ 清水→壯圍無已查證全程專用道，屬「專用道＋道路銜接段」",
+    "climb": "未查證；蘭陽平原平坦",
+    "time": "冬山–清水單程約 0.6–0.75 小時；冬山–壯圍約 1.3–1.7 小時（估算，不含找路）",
+    "transit": "台鐵冬山、羅東、宜蘭站；宜蘭目前無 YouBike（縣府規劃 2027 年上路），靠冬山站外／親水公園租車店（店名未查證）",
+    "supply": "親水公園有服務中心／餐飲；壯圍濱海沿途皆有公廁（東北角管理處）；冬山河補給點不多先備飲水（官方）",
+    "caution": "壯圍段南端官方僅寫「預定接蘭陽溪北岸」，跨蘭陽溪需經噶瑪蘭橋／蘭陽大橋一帶道路銜接、橋上動線未查證，出發前務必查地圖與管理處公告；濱海段颱風後曾封閉，出發前查東北角管理處；防風林小飛蚊多、濱海強風",
+    "startQuery": "冬山火車站 宜蘭縣冬山鄉",
+    "endQuery": "壯圍沙丘生態園區 宜蘭縣壯圍鄉",
+    "parkingRouteIds": [
+      "bike-dongshan",
+      "bike-zhuangwei"
+    ],
+    "sourceLabel": "宜蘭勁好玩",
+    "sourceUrl": "https://travel.yilan.gov.tw/zh-tw/column/36/",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%86%AC%E5%B1%B1%E7%81%AB%E8%BB%8A%E7%AB%99%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%86%AC%E5%B1%B1%E9%84%89",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A3%AF%E5%9C%8D%E6%B2%99%E4%B8%98%E7%94%9F%E6%85%8B%E5%9C%92%E5%8D%80%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%A3%AF%E5%9C%8D%E9%84%89",
+    "cyclingNavUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%86%AC%E5%B1%B1%E7%81%AB%E8%BB%8A%E7%AB%99%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%86%AC%E5%B1%B1%E9%84%89&destination=%E5%A3%AF%E5%9C%8D%E6%B2%99%E4%B8%98%E7%94%9F%E6%85%8B%E5%9C%92%E5%8D%80%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%A3%AF%E5%9C%8D%E9%84%89&travelmode=bicycling",
+    "parkingLots": [
+      {
+        "name": "冬山車站停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "平日 20 元／時（上限 80 元）、假日 30 元／時（上限 150 元）",
+        "query": "冬山車站停車場 宜蘭縣冬山鄉",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%86%AC%E5%B1%B1%E8%BB%8A%E7%AB%99%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%86%AC%E5%B1%B1%E9%84%89",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%86%AC%E5%B1%B1%E8%BB%8A%E7%AB%99%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%86%AC%E5%B1%B1%E9%84%89"
+      },
+      {
+        "name": "冬山河親水公園停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "園區小車 50 元／次",
+        "query": "冬山河親水公園停車場 宜蘭縣五結鄉",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%86%AC%E5%B1%B1%E6%B2%B3%E8%A6%AA%E6%B0%B4%E5%85%AC%E5%9C%92%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E4%BA%94%E7%B5%90%E9%84%89",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%86%AC%E5%B1%B1%E6%B2%B3%E8%A6%AA%E6%B0%B4%E5%85%AC%E5%9C%92%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E4%BA%94%E7%B5%90%E9%84%89"
+      },
+      {
+        "name": "壯圍沙丘生態園區停車場",
+        "fee": "free",
+        "feeLabel": "免費",
+        "note": "園區內兩處停車場，免費",
+        "query": "壯圍沙丘生態園區停車場 宜蘭縣壯圍鄉",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A3%AF%E5%9C%8D%E6%B2%99%E4%B8%98%E7%94%9F%E6%85%8B%E5%9C%92%E5%8D%80%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%A3%AF%E5%9C%8D%E9%84%89",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%A3%AF%E5%9C%8D%E6%B2%99%E4%B8%98%E7%94%9F%E6%85%8B%E5%9C%92%E5%8D%80%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%A3%AF%E5%9C%8D%E9%84%89"
+      }
+    ]
+  },
+  {
+    "id": "link-tamsui-shuangwan",
+    "name": "北海岸串淡水：淡水漁人碼頭→淺水灣→雙灣自行車道→白沙灣",
+    "area": "新北市淡水→三芝→石門",
+    "level": 4,
+    "kind": "進階長串",
+    "audience": "⚠️ 全串僅適合有公路騎乘經驗成人，不建議親子／新手；親子請開車／公車到淺水灣或白沙灣只騎雙灣段（Lv.1–2）",
+    "segments": [
+      {
+        "label": "淡水漁人碼頭 → 淡海新市鎮 → 台 2 線淡金公路（與汽機車混行）→ 淺水灣",
+        "dist": "約 16 km（估算，淺水灣位於台 2 線 14.5–16.5 km 處）；無專用道直達"
+      },
+      {
+        "label": "雙灣自行車道：芝蘭公園（淺水灣）→ 麟山鼻 → 白沙灣",
+        "dist": "8 km、騎乘 30–60 分（北海岸及觀音山管理處官方）；2025 年古庄段跨橋貫通長年斷點"
+      }
+    ],
+    "total": "全串約 24 km（估算）；只騎雙灣往返 16 km",
+    "climb": "未查證；雙灣坡度平緩（官方），台 2 段緩起伏",
+    "time": "全串騎乘約 1.6–2.0 小時；雙灣單程約 0.5–0.7 小時（估算）",
+    "transit": "捷運淡水站轉公車 862／863 等往三芝石門（班次未查證）；淺水灣／白沙灣 YouBike 站名未查證",
+    "supply": "淺水灣咖啡店群、白沙灣遊客中心可補給；廁所逐點未查證",
+    "caution": "台 2 線車速快、重車多、路肩狀況未查證，親子勿騎淡水–淺水灣段；北觀處金色水岸＋雙灣＋灣塔＋萬金約 90.8 km 為公路串接口徑，非全專用道",
+    "startQuery": "淡水漁人碼頭 新北市淡水區",
+    "endQuery": "白沙灣遊客中心 新北市石門區",
+    "parkingRouteIds": [
+      "bike-tamsui"
+    ],
+    "sourceLabel": "北海岸及觀音山國家風景區管理處",
+    "sourceUrl": "https://www.northguan-nsa.gov.tw/user/article.aspx?Lang=1&SNo=04006075",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B7%A1%E6%B0%B4%E6%BC%81%E4%BA%BA%E7%A2%BC%E9%A0%AD%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E6%B2%99%E7%81%A3%E9%81%8A%E5%AE%A2%E4%B8%AD%E5%BF%83%20%E6%96%B0%E5%8C%97%E5%B8%82%E7%9F%B3%E9%96%80%E5%8D%80",
+    "cyclingNavUrl": "https://www.google.com/maps/dir/?api=1&origin=%E6%B7%A1%E6%B0%B4%E6%BC%81%E4%BA%BA%E7%A2%BC%E9%A0%AD%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80&destination=%E7%99%BD%E6%B2%99%E7%81%A3%E9%81%8A%E5%AE%A2%E4%B8%AD%E5%BF%83%20%E6%96%B0%E5%8C%97%E5%B8%82%E7%9F%B3%E9%96%80%E5%8D%80&travelmode=bicycling",
+    "parkingLots": [
+      {
+        "name": "漁人碼頭停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "觀海路 199 號，平日 30 元／時（上限 120 元）、假日 40 元／時（上限 160 元），前 30 分鐘免費",
+        "query": "淡水漁人碼頭停車場 觀海路199號 新北市淡水區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B7%A1%E6%B0%B4%E6%BC%81%E4%BA%BA%E7%A2%BC%E9%A0%AD%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E8%A7%80%E6%B5%B7%E8%B7%AF199%E8%99%9F%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E6%B7%A1%E6%B0%B4%E6%BC%81%E4%BA%BA%E7%A2%BC%E9%A0%AD%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E8%A7%80%E6%B5%B7%E8%B7%AF199%E8%99%9F%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80"
+      },
+      {
+        "name": "淡水三民立體停車場（老街端）",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "老街附近，50 元／時",
+        "query": "淡水三民立體停車場 新北市淡水區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B7%A1%E6%B0%B4%E4%B8%89%E6%B0%91%E7%AB%8B%E9%AB%94%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E6%B7%A1%E6%B0%B4%E4%B8%89%E6%B0%91%E7%AB%8B%E9%AB%94%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80"
+      }
+    ]
+  },
+  {
+    "id": "link-fulong-caoling",
+    "name": "福隆舊草嶺串東北角環狀：福隆→隧道→石城→馬崗→三貂角→卯澳→福隆",
+    "area": "新北市貢寮→宜蘭頭城石城",
+    "level": 3,
+    "kind": "親子短串",
+    "audience": "親子建議 10 km 隧道來回版；20–30 km 環狀含台 2 線混行，適合國中以上",
+    "segments": [
+      {
+        "label": "福隆車站 → 舊草嶺隧道北口 → 隧道 → 南口石城服務區",
+        "dist": "隧道 2,167 m；隧道來回版約 10 km（管理處官方選項）"
+      },
+      {
+        "label": "石城 → 台 2 線濱海段 → 馬崗 → 三貂角燈塔（上坡支線）→ 卯澳 → 回福隆",
+        "dist": "環狀全程約 20 km，另有 30 km 官方選項（福隆為中心北至鹽寮、南至石城）"
+      }
+    ],
+    "total": "10 km（隧道來回）／20 km／30 km 三種官方選項；延伸鼻頭角／龍洞需再走台 2 線、距離未查證，不建議同日硬串",
+    "climb": "官方未查證；隧道平緩，濱海段緩起伏、三貂角支線爬坡",
+    "time": "20 km 騎乘約 1.3–1.7 小時；30 km 約 2.0–2.5 小時（估算）",
+    "transit": "台鐵福隆、石城站；卯澳一帶無站；福隆站前多家租車店（店名未查證），官方建議環狀租電動自行車；YouBike 附近無站（見原路線卡）",
+    "supply": "福隆遊客中心、石城服務區有廁所飲水（路網資料）；卯澳／馬崗漁村小吃可補給",
+    "caution": "舊草嶺隧道開放 6/1–9/30 08:30–17:30（17:00 清場）、10/1–5/31 08:30–17:00（16:30 清場），12:30–13:30 管控休息，例假日僅限自行車、並排協力車禁止（管理處）；隧道濕滑減速；環狀部分路段經過車速較快的台 2 線（管理處警告）",
+    "startQuery": "福隆火車站 新北市貢寮區",
+    "endQuery": "福隆火車站 新北市貢寮區",
+    "parkingRouteIds": [
+      "bike-caoling"
+    ],
+    "sourceLabel": "東北角及宜蘭海岸國家風景區管理處",
+    "sourceUrl": "https://www.necoast-nsa.gov.tw/Bike.aspx?a=3640&l=1",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E9%9A%86%E7%81%AB%E8%BB%8A%E7%AB%99%20%E6%96%B0%E5%8C%97%E5%B8%82%E8%B2%A2%E5%AF%AE%E5%8D%80",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E9%9A%86%E7%81%AB%E8%BB%8A%E7%AB%99%20%E6%96%B0%E5%8C%97%E5%B8%82%E8%B2%A2%E5%AF%AE%E5%8D%80",
+    "cyclingNavUrl": "https://www.google.com/maps/dir/?api=1&origin=%E7%A6%8F%E9%9A%86%E7%81%AB%E8%BB%8A%E7%AB%99%20%E6%96%B0%E5%8C%97%E5%B8%82%E8%B2%A2%E5%AF%AE%E5%8D%80&destination=%E7%A6%8F%E9%9A%86%E7%81%AB%E8%BB%8A%E7%AB%99%20%E6%96%B0%E5%8C%97%E5%B8%82%E8%B2%A2%E5%AF%AE%E5%8D%80&travelmode=bicycling",
+    "parkingLots": [
+      {
+        "name": "福隆停車場",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "福隆火車站對面，平日 20 元／時、假日 40 元／時",
+        "query": "福隆停車場 福隆火車站 新北市貢寮區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E9%9A%86%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E7%A6%8F%E9%9A%86%E7%81%AB%E8%BB%8A%E7%AB%99%20%E6%96%B0%E5%8C%97%E5%B8%82%E8%B2%A2%E5%AF%AE%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E7%A6%8F%E9%9A%86%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E7%A6%8F%E9%9A%86%E7%81%AB%E8%BB%8A%E7%AB%99%20%E6%96%B0%E5%8C%97%E5%B8%82%E8%B2%A2%E5%AF%AE%E5%8D%80"
+      },
+      {
+        "name": "舊草嶺隧道北口小型停車場",
+        "fee": "unknown",
+        "feeLabel": "收費未查證",
+        "note": "隧道景點旁，正式名稱與收費未查證",
+        "query": "舊草嶺隧道北口 停車場 新北市貢寮區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%88%8A%E8%8D%89%E5%B6%BA%E9%9A%A7%E9%81%93%E5%8C%97%E5%8F%A3%20%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E8%B2%A2%E5%AF%AE%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E8%88%8A%E8%8D%89%E5%B6%BA%E9%9A%A7%E9%81%93%E5%8C%97%E5%8F%A3%20%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%8C%97%E5%B8%82%E8%B2%A2%E5%AF%AE%E5%8D%80"
+      }
+    ]
+  },
+  {
+    "id": "link-shezi-guandu",
+    "name": "社子島串關渡串北投短串（親子版）",
+    "area": "台北市士林・北投",
+    "level": 2,
+    "kind": "親子短串",
+    "audience": "親子大童、新手短串",
+    "segments": [
+      {
+        "label": "社子島環島（島頭公園起訖）",
+        "dist": "9 km、約 40 分（水利處官方）"
+      },
+      {
+        "label": "社子島島頭 → 基隆河右岸 → 關渡碼頭",
+        "dist": "約 6–8 km（估算）"
+      },
+      {
+        "label": "（延伸）關渡 → 貴子坑溪／雙溪自行車道（北投）",
+        "dist": "貴子坑溪約 5 km（舊口徑）、雙溪左右岸各約 2.8 km"
+      }
+    ],
+    "total": "短串總約 15–20 km（估算，依延伸段而異）",
+    "climb": "未查證；堤頂平坦",
+    "time": "騎乘約 1.0–1.6 小時（估算）",
+    "transit": "捷運劍潭、士林、關渡站可撤退；水利處租借站關渡、大稻埕；YouBike 社子島島頭公園站（見原路線卡）",
+    "supply": "關渡宮周邊商家可補給；廁所逐點未查證，自備水壺",
+    "caution": "堤頂少遮蔭要防曬；冬季東北季風側風強，小孩握穩把手；與行人共用段禮讓",
+    "startQuery": "社子島島頭公園 台北市士林區",
+    "endQuery": "關渡碼頭 台北市北投區",
+    "parkingRouteIds": [
+      "bike-shezidao"
+    ],
+    "sourceLabel": "臺北市水利工程處",
+    "sourceUrl": "https://heo.gov.taipei/cp.aspx?n=1F4BB3A41B266BB7",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BE%E5%AD%90%E5%B3%B6%E5%B3%B6%E9%A0%AD%E5%85%AC%E5%9C%92%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%97%9C%E6%B8%A1%E7%A2%BC%E9%A0%AD%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80",
+    "cyclingNavUrl": "https://www.google.com/maps/dir/?api=1&origin=%E7%A4%BE%E5%AD%90%E5%B3%B6%E5%B3%B6%E9%A0%AD%E5%85%AC%E5%9C%92%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80&destination=%E9%97%9C%E6%B8%A1%E7%A2%BC%E9%A0%AD%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80&travelmode=bicycling",
+    "parkingLots": [
+      {
+        "name": "島頭公園入口路邊停車（未查證停車場名稱）",
+        "fee": "unknown",
+        "feeLabel": "收費未查證",
+        "note": "附近無查證到的公有停車場，僅入口路邊停車，收費未查證，車位有限",
+        "query": "社子島島頭公園 停車場 台北市士林區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BE%E5%AD%90%E5%B3%B6%E5%B3%B6%E9%A0%AD%E5%85%AC%E5%9C%92%20%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E7%A4%BE%E5%AD%90%E5%B3%B6%E5%B3%B6%E9%A0%AD%E5%85%AC%E5%9C%92%20%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80"
+      }
+    ]
+  },
+  {
+    "id": "link-jingmei-xindian",
+    "name": "景美溪串新店溪：動物園／道南→景美→公館→華江",
+    "area": "台北市文山→中正→萬華",
+    "level": 2,
+    "kind": "親子短串",
+    "audience": "親子大童、新手；可搭配動物園與恆光橋遊戲場",
+    "segments": [
+      {
+        "label": "道南河濱公園（動物園端）→ 景美溪右岸 → 景美 → 新店溪口",
+        "dist": "景美溪右岸 8.1 km、左岸 3.8 km（水利處官方）；道南→新店溪口約 12.5 km（索引口徑）"
+      },
+      {
+        "label": "新店溪右岸（台北側）→ 公館／古亭 → 華江",
+        "dist": "新店溪台北側 8.5 km（官方段長），本段為其子段"
+      }
+    ],
+    "total": "約 17–20 km（估算）",
+    "climb": "未查證；河濱平坦",
+    "time": "騎乘約 1.2–1.6 小時（估算），含遊戲場停留抓半天",
+    "transit": "捷運動物園、景美、萬隆、公館站可撤退；水利處租借站木柵、景福／公館水岸；YouBike 起訖站見原路線卡",
+    "supply": "動物園、公館商圈可補給；廁所逐點未查證",
+    "caution": "橋下遊戲場假日人多；河濱道與行人共用段禮讓慢行",
+    "startQuery": "道南河濱公園 台北市文山區",
+    "endQuery": "華江橋 台北市萬華區",
+    "parkingRouteIds": [
+      "bike-jingmei"
+    ],
+    "sourceLabel": "臺北市水利工程處",
+    "sourceUrl": "https://heo.gov.taipei/News_Content.aspx?n=4AF4F4DF1C70DDD9&sms=87415A8B9CE81B16&s=D8FAEF61CEF7EB7B",
+    "startGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E5%8D%97%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80",
+    "endGoogleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%8F%AF%E6%B1%9F%E6%A9%8B%20%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80",
+    "cyclingNavUrl": "https://www.google.com/maps/dir/?api=1&origin=%E9%81%93%E5%8D%97%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80&destination=%E8%8F%AF%E6%B1%9F%E6%A9%8B%20%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80&travelmode=bicycling",
+    "parkingLots": [
+      {
+        "name": "動物園河川高灘地堤外停車場（道南端）",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "新光路二段 2 號，約 1,228 格，平日 50 元／次、假日 60 元／時（06–18 時）",
+        "query": "動物園河川高灘地堤外停車場 新光路二段2號 台北市文山區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8B%95%E7%89%A9%E5%9C%92%E6%B2%B3%E5%B7%9D%E9%AB%98%E7%81%98%E5%9C%B0%E5%A0%A4%E5%A4%96%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%85%89%E8%B7%AF%E4%BA%8C%E6%AE%B52%E8%99%9F%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E5%8B%95%E7%89%A9%E5%9C%92%E6%B2%B3%E5%B7%9D%E9%AB%98%E7%81%98%E5%9C%B0%E5%A0%A4%E5%A4%96%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E6%96%B0%E5%85%89%E8%B7%AF%E4%BA%8C%E6%AE%B52%E8%99%9F%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80"
+      },
+      {
+        "name": "景美堤邊路邊停車格",
+        "fee": "paid",
+        "feeLabel": "付費",
+        "note": "計次 50 元／次（舊公告，現行費率未查證）",
+        "query": "景美河濱公園 停車場 台北市文山區",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%99%AF%E7%BE%8E%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92%20%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80",
+        "googleNavUrl": "https://www.google.com/maps/dir/?api=1&destination=%E6%99%AF%E7%BE%8E%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92%20%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80"
+      }
+    ]
+  }
+]
