@@ -38,6 +38,8 @@
   @media (prefers-reduced-motion:reduce){
     #route-back-btn{transition:none;}
   }
+  /* 縣市篩選同步：選了縣市後，不屬於該縣市的區塊／卡片先收起來 */
+  .county-sync-hide{display:none !important;}
 </style>
 <script>
 // 公開版同步主 App 最新版；「想去／去過」標記只存在本次瀏覽 session（記憶體），不寫入任何儲存、不連伺服器。
@@ -218,6 +220,216 @@
       }
     });
   }, { passive: true });
+})();
+</script>
+<script>
+// 縣市篩選同步：上方「1. 先選縣市」選了哪個縣市，下方就只呈現該縣市的路線。
+// 登山／步道健行／自行車三個分頁、每個縣市都一樣；選專題（台北大縱走、大漢溪等）
+// 就只呈現該專題；把縣市選回空白則全部恢復。
+// 作法：同步下方原有的縣市篩選（讓列表本身只剩該縣市），再收起不屬於該縣市的
+// 專題區塊與卡片（例如選桃園市時，台北大縱走規劃與八段卡片不再留在下方）。
+(function () {
+  var PICKERS = [
+    { id: "下拉選擇登山路線", lower: "mountain-county", kind: "mountain" },
+    { id: "下拉選擇步道健行路線", lower: "trail-county", kind: "trail" },
+    { id: "下拉選擇自行車路線", lower: "twbike-county", kind: "bike" }
+  ];
+  var FILTER_SECTIONS = ["篩選", "難易度分級說明", "步道健行篩選", "自行車路線篩選", "自行車難易度分級說明"];
+  var syncing = false; // 程式同步觸發的事件，不當成使用者操作（避免來回觸發）
+  var scheduled = false;
+
+  function activePicker() {
+    for (var i = 0; i < PICKERS.length; i++) {
+      var sel = document.getElementById(PICKERS[i].id + "-county");
+      if (sel) return { cfg: PICKERS[i], countySel: sel, routeSel: document.getElementById(PICKERS[i].id) };
+    }
+    return null;
+  }
+  function setSelect(sel, value) {
+    if (!sel || sel.value === value) return;
+    var setter = Object.getOwnPropertyDescriptor(window.HTMLSelectElement.prototype, "value").set;
+    syncing = true;
+    try {
+      setter.call(sel, value);
+      sel.dispatchEvent(new Event("input", { bubbles: true }));
+      sel.dispatchEvent(new Event("change", { bubbles: true }));
+    } finally { syncing = false; }
+  }
+  function bikeCityButtons() {
+    return Array.prototype.slice.call(document.querySelectorAll('button[aria-label^="自行車縣市 "]'));
+  }
+  function clickBikeCity(city) {
+    var btns = bikeCityButtons();
+    var target = null, all = null;
+    btns.forEach(function (b) {
+      var name = b.getAttribute("aria-label").replace("自行車縣市 ", "");
+      if (name === city) target = b;
+      if (name === "全部") all = b;
+    });
+    var btn = target || all;
+    if (btn && btn.getAttribute("aria-pressed") !== "true") {
+      syncing = true;
+      try { btn.click(); } finally { syncing = false; }
+    }
+    return !!target;
+  }
+  function toggle(el, show) {
+    var hidden = el.classList.contains("county-sync-hide");
+    if (show && hidden) { el.classList.remove("county-sync-hide"); return true; }
+    if (!show && !hidden) { el.classList.add("county-sync-hide"); return true; }
+    return false;
+  }
+  function clearMarks() {
+    var changed = false;
+    document.querySelectorAll(".county-sync-hide").forEach(function (el) {
+      el.classList.remove("county-sync-hide"); changed = true;
+    });
+    return changed;
+  }
+
+  function apply() {
+    var active = activePicker();
+    if (!active) { clearMarks(); return; }
+    var label = active.countySel.value;
+    if (!label) { clearMarks(); return; }
+    var m = label.match(/^(北部|中部|南部|東部|離島)・(.+)$/);
+    var isCounty = !!m;
+    var city = isCounty ? m[2] : null;
+    var isGrand = label.indexOf("台北大縱走") !== -1;
+    var isRiverTopic = /大漢溪|接續段|淡水河/.test(label);
+
+    // 1) 同步下方原有縣市篩選：列表本身只剩該縣市（專題則回到全部，靠下方收起其他卡片）
+    setSelect(document.getElementById(active.cfg.lower), isCounty ? city : "全部");
+    var bikeHasCity = true;
+    if (active.cfg.kind === "bike") bikeHasCity = clickBikeCity(isCounty ? city : "全部");
+
+    // 2) 該縣市／專題的路線卡 id（路線下拉選單的選項就是清單）
+    var allowed = {};
+    if (active.routeSel) {
+      Array.prototype.forEach.call(active.routeSel.options, function (opt) {
+        if (!opt.value) return;
+        allowed[opt.value] = true;
+        allowed["card-" + opt.value] = true;
+        if (opt.value.indexOf("card-") === 0) allowed[opt.value.slice(5)] = true;
+      });
+    }
+    // 台北大縱走八段就是台北市的路線，選台北市時一併呈現
+    if (active.cfg.kind === "mountain" && city === "台北市") {
+      document.querySelectorAll('article[id^="grand-"]').forEach(function (a) { allowed[a.id] = true; });
+    }
+
+    var changed = false;
+    // 3) 卡片：只留該縣市／專題的
+    document.querySelectorAll("article[id]").forEach(function (a) {
+      if (toggle(a, !!allowed[a.id])) changed = true;
+    });
+    // 4) 區塊：專題／規劃／總覽地圖不屬於所選縣市就收起；篩選區只在選縣市時留著（已同步）
+    document.querySelectorAll("section").forEach(function (sec) {
+      var name = sec.getAttribute("aria-label") || "";
+      var show;
+      if (name === "健行路線規劃") {
+        show = active.cfg.kind === "mountain" && (isGrand || city === "台北市");
+      } else if (name === "全程地圖總覽") {
+        show = active.cfg.kind === "bike" && isRiverTopic;
+      } else if (FILTER_SECTIONS.indexOf(name) !== -1) {
+        show = isCounty;
+        // 自行車北部列表沒有這個縣市時，它的難易度／篩選區也收起（全台列表在上方專題區）
+        if (show && active.cfg.kind === "bike" && !bikeHasCity &&
+            (name === "自行車路線篩選" || name === "自行車難易度分級說明")) show = false;
+      } else {
+        var arts = sec.querySelectorAll("article[id]");
+        if (arts.length === 0) { show = true; }
+        else {
+          show = false;
+          arts.forEach(function (a) { if (allowed[a.id]) show = true; });
+        }
+      }
+      if (toggle(sec, show)) changed = true;
+    });
+    // 5) 縣市小標題：只留所選縣市那個
+    document.querySelectorAll("h3").forEach(function (h) {
+      if (h.closest("article")) return;
+      var hm = (h.textContent || "").match(/(北部|中部|南部|東部|離島)・(.+?[市縣])\s*\d+\s*條/);
+      if (!hm) return;
+      if (toggle(h, isCounty && hm[2] === city)) changed = true;
+    });
+    // 地圖在隱藏後重新顯示時需要知道尺寸變了
+    if (changed) window.dispatchEvent(new Event("resize"));
+  }
+
+  function schedule() {
+    if (scheduled) return;
+    scheduled = true;
+    window.requestAnimationFrame(function () {
+      scheduled = false;
+      apply();
+    });
+  }
+
+  // 上方選縣市 → 同步下方；選回空白 → 下方篩選也回全部、全部恢復
+  document.addEventListener("change", function (e) {
+    var t = e.target;
+    if (!t || t.tagName !== "SELECT") return;
+    var active = activePicker();
+    if (!active) return;
+    if (t === active.countySel) {
+      if (!t.value) {
+        setSelect(document.getElementById(active.cfg.lower), "全部");
+        if (active.cfg.kind === "bike") clickBikeCity("全部");
+        clearMarks();
+      }
+      schedule();
+      window.setTimeout(schedule, 120);
+      return;
+    }
+    // 下方縣市篩選被改 → 上方選單跟著同步（雙向一致）
+    if (!syncing && t.id === active.cfg.lower) {
+      var city = t.value;
+      var target = "";
+      if (city && city !== "全部") {
+        Array.prototype.forEach.call(active.countySel.options, function (opt) {
+          if (opt.value.slice(-(city.length + 1)) === "・" + city) target = opt.value;
+        });
+      }
+      if (active.countySel.value !== target) {
+        var setter = Object.getOwnPropertyDescriptor(window.HTMLSelectElement.prototype, "value").set;
+        setter.call(active.countySel, target);
+        active.countySel.dispatchEvent(new Event("input", { bubbles: true }));
+        active.countySel.dispatchEvent(new Event("change", { bubbles: true }));
+      }
+      schedule();
+    }
+  });
+
+  // 自行車北部列表的縣市按鈕被按 → 上方選單跟著同步
+  document.addEventListener("click", function (e) {
+    if (syncing) return;
+    var b = e.target && e.target.closest ? e.target.closest("button") : null;
+    if (!b) return;
+    var mm = (b.getAttribute("aria-label") || "").match(/^自行車縣市 (.+)$/);
+    if (!mm) return;
+    var active = activePicker();
+    if (!active || active.cfg.kind !== "bike") return;
+    var city = mm[1];
+    var target = "";
+    if (city !== "全部") {
+      Array.prototype.forEach.call(active.countySel.options, function (opt) {
+        if (opt.value.slice(-(city.length + 1)) === "・" + city) target = opt.value;
+      });
+    }
+    if (active.countySel.value !== target) {
+      var setter = Object.getOwnPropertyDescriptor(window.HTMLSelectElement.prototype, "value").set;
+      setter.call(active.countySel, target);
+      active.countySel.dispatchEvent(new Event("input", { bubbles: true }));
+      active.countySel.dispatchEvent(new Event("change", { bubbles: true }));
+    }
+    schedule();
+  });
+
+  // React 重新渲染（換分頁、展開詳情、搜尋、想去／去過）後重新套用，確保不漏
+  var observer = new MutationObserver(schedule);
+  observer.observe(document.body, { childList: true, subtree: true });
+  schedule();
 })();
 </script>
 </body>
