@@ -1,0 +1,47 @@
+name: Repair route navigation
+on:
+  push:
+    paths: ['.github/workflows/repair-route-navigation.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Patch route navigation and validate
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re,base64
+          p=Path('index.html')
+          h=p.read_text()
+          marker='route-navigation-fix-v3'
+          if marker in h: raise SystemExit(0)
+          m=re.search(r'(<script src="data:application/javascript;base64,)([^"]+)("></script>)',h)
+          assert m
+          js=base64.b64decode(m[2]).decode()
+          start=js.index('function eE(a){')
+          end=js.index('function wx(',start)
+          old=js[start:end]
+          assert 'scrollIntoView' in old and 'CustomEvent(Ex' in old
+          new='''var routeJumpSerial=0;function eE(a){let l=window.scrollY,serial=++routeJumpSerial;function find(n){if(serial!==routeJumpSerial)return;let h=document.getElementById(a);if(!h||!h.getClientRects().length){if(n<30)setTimeout(()=>find(n+1),80);return}let g=h.querySelector("h3, h2")?.textContent?.trim()??"";window.dispatchEvent(new CustomEvent(Ex,{detail:{cardId:a,name:g,via:"jump",returnY:l}}));let k=h.querySelector('button[aria-label^="展開"]');if(k&&k.getAttribute("aria-expanded")!=="true")k.click();requestAnimationFrame(()=>requestAnimationFrame(()=>{if(serial!==routeJumpSerial)return;let target=document.getElementById(a);if(target&&target.getClientRects().length){let top=target.getBoundingClientRect().top+window.scrollY-100;window.scrollTo({top:Math.max(0,top),behavior:"instant"});target.style.outline="3px solid #f59e0b";setTimeout(()=>{target.style.outline=""},2200)}}))}setTimeout(()=>find(0),160)}'''
+          js=js[:start]+new+js[end:]
+          Path('/tmp/route-bundle.js').write_text(js)
+          h=h[:m.start(2)]+base64.b64encode(js.encode()).decode()+h[m.end(2):]
+          h=h.replace('    // 台北大縱走八段就是台北市的路線，選台北市時一併呈現','    if (!Object.keys(allowed).length) { clearMarks(); return; }\n    // 台北大縱走八段就是台北市的路線，選台北市時一併呈現',1)
+          h=h.replace('</head>','<!-- '+marker+' -->\n</head>',1)
+          p.write_text(h)
+          PY
+          if [ -f /tmp/route-bundle.js ]; then node --check /tmp/route-bundle.js; fi
+          git diff --stat
+      - name: Commit verified syntax patch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Fix route scroll after card rendering"
+            git push
+          fi
